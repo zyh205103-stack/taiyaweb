@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAIYA home — 奢侈品官网字体排版对比预览</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-300.woff2") format("woff2");
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-500.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --navy: #063846;
+      --cyan: #56b2cb;
+      --ink: #122228;
+      --muted: #4f6064;
+      --line: #dce4e6;
+      --soft: #f5f8f9;
+      --bg: #eef2f3;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top control bar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #063846;
+      color: #fff;
+      padding: 14px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 4px 20px rgba(6, 56, 70, 0.16);
+    }
+    .toolbar__title {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .toolbar__title strong {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+    .toolbar__title span {
+      font-size: 12px;
+      color: rgba(255,255,255,0.72);
+    }
+    .toolbar__controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pill-group {
+      display: inline-flex;
+      background: rgba(255,255,255,0.1);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .pill-btn {
+      border: 0;
+      background: transparent;
+      color: rgba(255,255,255,0.78);
+      font-family: inherit;
+      font-size: 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pill-btn.active {
+      background: #fff;
+      color: #063846;
+      font-weight: 500;
+    }
+
+    .wrap {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+    }
+
+    /* Principles summary strip */
+    .principles {
+      background: #fff;
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      border: 1px solid var(--line);
+    }
+    .principle h4 {
+      margin: 0 0 6px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+    }
+    .principle p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    /* Comparison grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .grid.is-single {
+      grid-template-columns: 1fr;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 24px rgba(6, 56, 70, 0.04);
+    }
+    .card.is-hidden { display: none; }
+
+    .card__meta {
+      padding: 14px 24px;
+      background: #f8fbfc;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card__meta-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 3px;
+      background: var(--navy);
+      color: #fff;
+    }
+    .tag--rec {
+      background: #0d667e;
+    }
+    .tag--base {
+      background: #6c7f85;
+    }
+    .card__ref {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .card__spec {
+      font-size: 11px;
+      color: #6b7d82;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    /* Simulated website preview blocks inside each card */
+    .preview {
+      padding: 34px 36px 38px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    /* Mini dark hero band */
+    .sim-hero {
+      background: linear-gradient(135deg, #063846 0%, #0b4a5c 100%);
+      color: #fff;
+      padding: 34px 32px;
+      border-radius: 4px;
+    }
+    .sim-eyebrow {
+      margin: 0 0 12px;
+      color: var(--cyan);
+      display: block;
+    }
+    .sim-hero .sim-eyebrow {
+      color: rgba(255,255,255,0.68);
+    }
+    .sim-h1 {
+      margin: 0 0 14px;
+      color: #fff;
+    }
+    .sim-hero-lead {
+      margin: 0 0 22px;
+      color: rgba(255,255,255,0.82);
+      max-width: 520px;
+    }
+    .sim-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #fff;
+      padding-bottom: 5px;
+      border-bottom: 1px solid rgba(255,255,255,0.45);
+      text-decoration: none;
+    }
+
+    /* Subpage section sample (Key accounts + HORECA) */
+    .sim-section {
+      border-top: 1px solid #edf2f4;
+      padding-top: 24px;
+    }
+    .sim-h2 {
+      margin: 0 0 10px;
+      color: var(--navy);
+    }
+    .sim-body {
+      margin: 0 0 22px;
+      color: var(--muted);
+      max-width: 560px;
+    }
+    .sim-h3 {
+      margin: 0 0 8px;
+      color: var(--navy);
+    }
+
+    /* Mini stat + quote row */
+    .sim-bottom {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid #edf2f4;
+      align-items: start;
+    }
+    .sim-stat-num {
+      color: var(--navy);
+      line-height: 1;
+      margin: 0 0 8px;
+    }
+    .sim-stat-label {
+      color: var(--cyan);
+      margin: 0 0 4px;
+    }
+    .sim-stat-desc {
+      color: var(--muted);
+      margin: 0;
+    }
+    .sim-quote {
+      margin: 0;
+      color: var(--ink);
+      padding-left: 16px;
+      border-left: 2px solid var(--cyan);
+    }
+
+    /* ============================================================
+       STYLE 0: CURRENT SITE (Baseline)
+       ============================================================ */
+    .style-current {
+      font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    .style-current .sim-eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .style-current .sim-h1 {
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .style-current .sim-hero-lead {
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.65;
+    }
+    .style-current .sim-cta {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+    }
+    .style-current .sim-h2 {
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.12;
+    }
+    .style-current .sim-h3 {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+    .style-current .sim-body {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.8;
+    }
+    .style-current .sim-stat-num {
+      font-size: 46px;
+      font-weight: 300;
+      letter-spacing: -0.03em;
+    }
+    .style-current .sim-stat-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+    }
+    .style-current .sim-stat-desc {
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .style-current .sim-quote {
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.75;
+    }
+
+    /* ============================================================
+       STYLE A: EUROPEAN LUXURY SERIF × SANS (DIOR / Ginori 1735 / Hermès)
+       ============================================================ */
+    .style-serif {
+      font-family: "Inter", "Noto Sans SC", "PingFang SC", sans-serif;
+    }
+    .style-serif .sim-eyebrow {
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .style-serif .sim-h1 {
+      font-family: "Cormorant Garamond", "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 42px;
+      font-weight: 400;
+      line-height: 1.18;
+      letter-spacing: 0.03em;
+    }
+    .style-serif .sim-hero-lead {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.9;
+      letter-spacing: 0.03em;
+    }
+    .style-serif .sim-cta {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .style-serif .sim-h2 {
+      font-family: "Cormorant Garamond", "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.22;
+      letter-spacing: 0.04em;
+    }
+    .style-serif .sim-h3 {
+      font-family: "Cormorant Garamond", "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.3;
+      letter-spacing: 0.03em;
+    }
+    .style-serif .sim-body {
+      font-size: 13.5px;
+      font-weight: 400;
+      line-height: 1.95;
+      letter-spacing: 0.03em;
+      color: #546469;
+    }
+    .style-serif .sim-stat-num {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 56px;
+      font-weight: 300;
+      letter-spacing: -0.01em;
+    }
+    .style-serif .sim-stat-label {
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+    }
+    .style-serif .sim-stat-desc {
+      font-size: 12.5px;
+      line-height: 1.8;
+      letter-spacing: 0.02em;
+    }
+    .style-serif .sim-quote {
+      font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.85;
+      letter-spacing: 0.03em;
+    }
+
+    /* ============================================================
+       STYLE B: QUIET LUXURY MINIMAL SANS (CELINE / Bottega Veneta / Aesop)
+       ============================================================ */
+    .style-minimal {
+      font-family: "Inter", "Noto Sans SC", "PingFang SC", sans-serif;
+    }
+    .style-minimal .sim-eyebrow {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    .style-minimal .sim-h1 {
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.28;
+      letter-spacing: 0.06em;
+    }
+    .style-minimal .sim-hero-lead {
+      font-size: 13.5px;
+      font-weight: 300;
+      line-height: 1.95;
+      letter-spacing: 0.03em;
+    }
+    .style-minimal .sim-cta {
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    .style-minimal .sim-h2 {
+      font-size: 26px;
+      font-weight: 400;
+      line-height: 1.3;
+      letter-spacing: 0.08em;
+    }
+    .style-minimal .sim-h3 {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.06em;
+    }
+    .style-minimal .sim-body {
+      font-size: 13.5px;
+      font-weight: 300;
+      line-height: 2.0;
+      letter-spacing: 0.03em;
+      color: #5a6a6f;
+    }
+    .style-minimal .sim-stat-num {
+      font-size: 44px;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+    }
+    .style-minimal .sim-stat-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+    }
+    .style-minimal .sim-stat-desc {
+      font-size: 12.5px;
+      font-weight: 300;
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+    }
+    .style-minimal .sim-quote {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.95;
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================================================
+       STYLE C: EDITORIAL GALLERY (Loro Piana / The Row / 器物展陈)
+       ============================================================ */
+    .style-gallery {
+      font-family: "Inter", "Noto Sans SC", "PingFang SC", sans-serif;
+    }
+    .style-gallery .sim-hero {
+      background: linear-gradient(135deg, #0d2e38 0%, #153e4a 100%);
+    }
+    .style-gallery .sim-eyebrow {
+      font-size: 10.5px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .style-gallery .sim-h1 {
+      font-family: "Playfair Display", "Noto Serif SC", "Songti SC", serif;
+      font-size: 36px;
+      font-weight: 400;
+      line-height: 1.26;
+      letter-spacing: 0.02em;
+    }
+    .style-gallery .sim-hero-lead {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.95;
+      letter-spacing: 0.02em;
+    }
+    .style-gallery .sim-cta {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .style-gallery .sim-h2 {
+      font-family: "Playfair Display", "Noto Serif SC", "Songti SC", serif;
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1.32;
+      letter-spacing: 0.04em;
+    }
+    .style-gallery .sim-h3 {
+      font-family: "Playfair Display", "Noto Serif SC", "Songti SC", serif;
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.03em;
+    }
+    .style-gallery .sim-body {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.95;
+      letter-spacing: 0.02em;
+      color: #4f6064;
+    }
+    .style-gallery .sim-stat-num {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 48px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    .style-gallery .sim-stat-label {
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+    }
+    .style-gallery .sim-stat-desc {
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .style-gallery .sim-quote {
+      font-family: "Playfair Display", "Noto Serif SC", serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.9;
+      letter-spacing: 0.02em;
+    }
+
+    /* Token table */
+    .table-box {
+      margin-top: 28px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid #edf2f4;
+      line-height: 1.6;
+    }
+    th {
+      background: #f8fbfc;
+      color: var(--navy);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+    tr:last-child td { border-bottom: 0; }
+    td code {
+      background: #f2f6f7;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-size: 11.5px;
+      color: #063846;
+    }
+
+    @media (max-width: 1080px) {
+      .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar__title">
+      <strong>TAIYA HOME · 奢侈品官网排版对比实验</strong>
+      <span>使用 TAIYA 真实文案与品牌色，直观对比 4 套字体层级系统</span>
+    </div>
+    <div class="toolbar__controls">
+      <div class="pill-group" role="group" aria-label="语言切换">
+        <button class="pill-btn active" data-lang="zh">中文视图</button>
+        <button class="pill-btn" data-lang="en">English View</button>
+      </div>
+      <div class="pill-group" role="group" aria-label="视图模式">
+        <button class="pill-btn active" data-view="all">四方案并排对比</button>
+        <button class="pill-btn" data-view="serif">仅看方案 A</button>
+        <button class="pill-btn" data-view="minimal">仅看方案 B</button>
+        <button class="pill-btn" data-view="gallery">仅看方案 C</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="principles">
+      <div class="principle">
+        <h4>01 · 字体性格分离</h4>
+        <p>法意奢牌（DIOR / Ginori 1735 / Hermès）惯用「衬线大标题 × 无衬线正文」，器物工艺感与信息清晰度兼得。</p>
+      </div>
+      <div class="principle">
+        <h4>02 · 眉标宽字距大写</h4>
+        <p>将眉标与 CTA 收至 10–11px，字距拉宽至 <code>0.18–0.24em</code>，无需粗黑即可自然拉开信息层级。</p>
+      </div>
+      <div class="principle">
+        <h4>03 · 中文空气感排版</h4>
+        <p>英文大标题微收字距，中文标题反而需要 <code>+0.04~0.08em</code> 字距与 <code>1.9+</code> 正文行高，摆脱默认系统黑体的局促感。</p>
+      </div>
+      <div class="principle">
+        <h4>04 · 轻盈字重与柔和灰</h4>
+        <p>正文保持 <code>13.5–14px</code>、柔和灰蓝（<code>#546469</code>），把视觉重心留给产品摄影、标题与留白。</p>
+      </div>
+    </section>
+
+    <section class="grid" id="compareGrid">
+      <!-- 0. Current -->
+      <article class="card style-current" data-card="current">
+        <div class="card__meta">
+          <div class="card__meta-left">
+            <span class="tag tag--base">当前官网（现状）</span>
+            <span class="card__ref">Inter + 系统默认黑体</span>
+          </div>
+          <span class="card__spec">H1 500 · H2 500 · Body 14px/1.8</span>
+        </div>
+        <div class="preview" data-preview></div>
+      </article>
+
+      <!-- A. Serif x Sans -->
+      <article class="card style-serif" data-card="serif">
+        <div class="card__meta">
+          <div class="card__meta-left">
+            <span class="tag tag--rec">方案 A · 推荐</span>
+            <span class="card__ref">法意奢华衬线派（DIOR / Ginori 1735 / Hermès）</span>
+          </div>
+          <span class="card__spec">Cormorant + 思源宋体 · Inter + 思源黑体</span>
+        </div>
+        <div class="preview" data-preview></div>
+      </article>
+
+      <!-- B. Quiet Luxury Minimal -->
+      <article class="card style-minimal" data-card="minimal">
+        <div class="card__meta">
+          <div class="card__meta-left">
+            <span class="tag">方案 B</span>
+            <span class="card__ref">现代静奢极简派（CELINE / Bottega Veneta / Aesop）</span>
+          </div>
+          <span class="card__spec">轻字重 300/400 · 宽字距 0.08–0.24em</span>
+        </div>
+        <div class="preview" data-preview></div>
+      </article>
+
+      <!-- C. Editorial Gallery -->
+      <article class="card style-gallery" data-card="gallery">
+        <div class="card__meta">
+          <div class="card__meta-left">
+            <span class="tag">方案 C</span>
+            <span class="card__ref">当代画廊展陈派（Loro Piana / The Row）</span>
+          </div>
+          <span class="card__spec">Playfair + 思源宋体 400 · 收敛柔和</span>
+        </div>
+        <div class="preview" data-preview></div>
+      </article>
+    </section>
+
+    <section class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>层级元素</th>
+            <th>当前官网（现状）</th>
+            <th>方案 A · 法意奢华衬线（推荐）</th>
+            <th>方案 B · 现代静奢极简</th>
+            <th>方案 C · 当代画廊展陈</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Hero 主标题 (H1)</strong></td>
+            <td>Inter / 系统黑体 · <code>500</code> · 字距 <code>-0.02em</code></td>
+            <td>Cormorant + 思源宋体 · <code>400</code> · 字距 <code>+0.03em</code></td>
+            <td>Inter + 思源黑体 · <code>300</code> · 字距 <code>+0.06em</code></td>
+            <td>Playfair + 思源宋体 · <code>400</code> · 字距 <code>+0.02em</code></td>
+          </tr>
+          <tr>
+            <td><strong>板块标题 (H2)</strong></td>
+            <td>无衬线 · <code>500</code> · 行高 <code>1.12</code></td>
+            <td>衬线体 · <code>500</code> · 字距 <code>+0.04em</code> · 行高 <code>1.22</code></td>
+            <td>无衬线 · <code>400</code> · 字距 <code>+0.08em</code> · 行高 <code>1.30</code></td>
+            <td>衬线体 · <code>400</code> · 字距 <code>+0.04em</code> · 行高 <code>1.32</code></td>
+          </tr>
+          <tr>
+            <td><strong>眉标 &amp; CTA 按钮</strong></td>
+            <td><code>11–12px</code> · 字距 <code>0.12–0.14em</code></td>
+            <td><code>10.5–11px</code> · 字距 <code>0.22em</code> · 全大写</td>
+            <td><code>10–10.5px</code> · 字距 <code>0.24em</code> · 全大写</td>
+            <td><code>10.5–11px</code> · 字距 <code>0.18em</code> · 全大写</td>
+          </tr>
+          <tr>
+            <td><strong>正文段落 (Body)</strong></td>
+            <td><code>14px</code> · 行高 <code>1.8</code> · 无字距调整</td>
+            <td><code>13.5px</code> · 行高 <code>1.95</code> · 字距 <code>+0.03em</code></td>
+            <td><code>13.5px</code> · 字重 <code>300</code> · 行高 <code>2.0</code></td>
+            <td><code>14px</code> · 行高 <code>1.95</code> · 字距 <code>+0.02em</code></td>
+          </tr>
+          <tr>
+            <td><strong>品牌气质倾向</strong></td>
+            <td>清晰现代，但偏商务 SaaS / 资讯风</td>
+            <td>欧洲工艺传承感强，最贴合瓷器/刀叉/器皿</td>
+            <td>极简冷静、建筑设计感强，适合当代买手风</td>
+            <td>克制温和、杂志画册感，不张扬但耐看</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    const COPY = {
+      zh: {
+        eyebrowHero: 'SERVICES / B2B 零售渠道',
+        h1: '欧洲餐桌器皿<br>进入中国市场的长期伙伴',
+        lead: '携手线上精选买手平台、生活方式概念店与国际酒店集团，将葡萄牙与意大利的手工器皿带入日常餐桌与礼赠场景。',
+        cta: '探索合作品牌 →',
+        eyebrowSec: 'SELECTED CLIENTS / HORECA',
+        h2a: '重点客户',
+        bodyA: '携手线上精选买手平台、生活方式概念店、品质区域零售集团，以及知名珠宝与跨国企业伙伴，覆盖线下零售陈列与企业礼赠等多元合作场景。',
+        h3b: '酒店餐饮',
+        bodyB: '服务国际酒店集团、品牌会所与体验空间，以及精致餐厅与咖啡馆，为宴会餐桌、贵宾接待与日常餐饮场景提供欧洲器皿方案。',
+        statNum: '04',
+        statLabel: 'E-COMMERCE',
+        statDesc: 'Cutipol、Costa Nova、Le Parfait 与 KAPKA 天猫旗舰店。',
+        quote: '力求通过追求个人价值、行业价值和社会贡献，塑造有灵魂和责任感的企业。'
+      },
+      en: {
+        eyebrowHero: 'SERVICES / B2B RETAIL NETWORK',
+        h1: 'European tableware<br>built for China’s modern table',
+        lead: 'From Portuguese porcelain and hand-forged cutlery to Italian ceramics — TAIYA connects heritage European maisons with retail, gifting and hospitality across China.',
+        cta: 'EXPLORE OUR BRANDS →',
+        eyebrowSec: 'SELECTED CLIENTS / HORECA',
+        h2a: 'Key accounts',
+        bodyA: 'Partnering with curated retail platforms, lifestyle concept stores, respected regional retail groups, as well as jewellery houses and international corporate clients across retail merchandising and bespoke gifting.',
+        h3b: 'HORECA & Brand Spaces',
+        bodyB: 'Supporting international hotel groups, brand clubs and experience spaces, as well as fine dining rooms and cafés — supplying European tableware for banquets, VIP hospitality and everyday service.',
+        statNum: '04',
+        statLabel: 'E-COMMERCE',
+        statDesc: 'Cutipol, Costa Nova, Le Parfait and KAPKA live on Tmall.',
+        quote: 'Striving to build a soulful and responsible company through personal value, industry value and social contribution.'
+      }
+    };
+
+    function render(lang) {
+      const c = COPY[lang];
+      const html = `
+        <div class="sim-hero">
+          <span class="sim-eyebrow">${c.eyebrowHero}</span>
+          <h1 class="sim-h1">${c.h1}</h1>
+          <p class="sim-hero-lead">${c.lead}</p>
+          <a class="sim-cta" href="javascript:void(0)">${c.cta}</a>
+        </div>
+        <div class="sim-section">
+          <span class="sim-eyebrow">${c.eyebrowSec}</span>
+          <h2 class="sim-h2">${c.h2a}</h2>
+          <p class="sim-body">${c.bodyA}</p>
+          <h3 class="sim-h3">${c.h3b}</h3>
+          <p class="sim-body" style="margin-bottom:0">${c.bodyB}</p>
+        </div>
+        <div class="sim-bottom">
+          <div>
+            <p class="sim-stat-num">${c.statNum}</p>
+            <p class="sim-stat-label">${c.statLabel}</p>
+            <p class="sim-stat-desc">${c.statDesc}</p>
+          </div>
+          <blockquote class="sim-quote">${c.quote}</blockquote>
+        </div>
+      `;
+      document.querySelectorAll('[data-preview]').forEach(el => { el.innerHTML = html; });
+    }
+
+    render('zh');
+
+    document.querySelectorAll('[data-lang]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-lang]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.lang);
+      });
+    });
+
+    const grid = document.getElementById('compareGrid');
+    document.querySelectorAll('[data-view]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-view]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const v = btn.dataset.view;
+        const cards = document.querySelectorAll('[data-card]');
+        if (v === 'all') {
+          grid.classList.remove('is-single');
+          cards.forEach(c => c.classList.remove('is-hidden'));
+        } else {
+          grid.classList.add('is-single');
+          cards.forEach(c => {
+            c.classList.toggle('is-hidden', c.dataset.card !== v);
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLW — 4 套法式视觉体系方案对比预览（Logo + 官网一体化）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-300.woff2") format("woff2");
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/inter-500.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      /* Theme 1: Vertical French Flag (Burgundy Red Header -> Ivory Body -> Navy + Beige Footer) */
+      --header-bg: #7c242d;
+      --header-text: #faf7f2;
+      --header-muted: rgba(250, 247, 242, 0.78);
+      --header-border: rgba(250, 247, 242, 0.16);
+
+      --body-bg: #faf8f4;
+      --band-houses-bg: transparent;
+      --band-system-bg: transparent;
+      --body-card: #ffffff;
+      --body-ink: #1b2e4b;
+      --body-muted: #5a677d;
+      --body-line: #e7dfd5;
+
+      --footer-left-bg: #1b2e4b;
+      --footer-left-text: #f4f1ec;
+      --footer-left-muted: rgba(244, 241, 236, 0.72);
+      --footer-left-line: rgba(244, 241, 236, 0.18);
+
+      --footer-right-bg: #eae2da;
+      --footer-right-text: #222831;
+      --footer-right-muted: #6e655e;
+      --footer-right-line: rgba(34, 40, 49, 0.14);
+
+      --accent-red: #7c242d;
+      --accent-blue: #1b2e4b;
+      --flag-blue-tint: rgba(27, 46, 75, 0.22);
+      --flag-red-tint: rgba(124, 36, 45, 0.22);
+      --flag-white-tint: #faf8f4;
+    }
+
+    /* Theme 2: French Linen Selvedge & Soft Pastel Tricolor */
+    body[data-theme="linen"] {
+      --header-bg: #faf8f4;
+      --header-text: #1b2e4b;
+      --header-muted: #6d7582;
+      --header-border: #e9e2d8;
+
+      --body-bg: #faf8f4;
+      --band-houses-bg: #edf1f5;
+      --band-system-bg: #f6eeec;
+      --body-card: #ffffff;
+      --body-ink: #1b2e4b;
+      --body-muted: #5d6878;
+      --body-line: #e1d9cf;
+
+      --footer-left-bg: #1e3352;
+      --footer-right-bg: #eae2da;
+
+      --accent-red: #9f424b;
+      --accent-blue: #1e3352;
+      --flag-blue-tint: #cddae6;
+      --flag-red-tint: #e6cdca;
+      --flag-white-tint: #faf8f4;
+    }
+
+    /* Theme 3: Sabre Color Gallery (Crisp White Canvas + Navy Spine + Brand Color Pop) */
+    body[data-theme="gallery"] {
+      --header-bg: #ffffff;
+      --header-text: #182b49;
+      --header-muted: #647185;
+      --header-border: #eaedf1;
+
+      --body-bg: #ffffff;
+      --band-houses-bg: #f9fafb;
+      --band-system-bg: #ffffff;
+      --body-card: #ffffff;
+      --body-ink: #182b49;
+      --body-muted: #586578;
+      --body-line: #e4e8ee;
+
+      --footer-left-bg: #182b49;
+      --footer-right-bg: #f2ece4;
+
+      --accent-red: #c63a2e;
+      --accent-blue: #182b49;
+      --flag-blue-tint: #dce5f0;
+      --flag-red-tint: #f2dad7;
+      --flag-white-tint: #ffffff;
+    }
+
+    /* Theme 4: Parisian Heritage Atelier (Parchment + Double Hairline + Wax Seal Red) */
+    body[data-theme="atelier"] {
+      --header-bg: #f7f3ea;
+      --header-text: #182b49;
+      --header-muted: #646159;
+      --header-border: #cfc6b5;
+
+      --body-bg: #f7f3ea;
+      --band-houses-bg: #f2ede2;
+      --band-system-bg: #f7f3ea;
+      --body-card: #fbf8f2;
+      --body-ink: #182b49;
+      --body-muted: #57585c;
+      --body-line: #cfc6b5;
+
+      --footer-left-bg: #152338;
+      --footer-right-bg: #eae2d6;
+
+      --accent-red: #8b2635;
+      --accent-blue: #182b49;
+      --flag-blue-tint: rgba(24, 43, 73, 0.14);
+      --flag-red-tint: rgba(139, 38, 53, 0.16);
+      --flag-white-tint: #fbf8f2;
+    }
+
+    /* Theme 5: Original Reference */
+    body[data-theme="original"] {
+      --header-bg: #faf8f4;
+      --header-text: #222222;
+      --header-muted: #666666;
+      --header-border: #e5dfd8;
+
+      --body-bg: #faf8f4;
+      --band-houses-bg: transparent;
+      --band-system-bg: transparent;
+      --body-card: #ffffff;
+      --body-ink: #173e43;
+      --body-muted: #5f6b6c;
+      --body-line: #e5dfd8;
+
+      --footer-left-bg: #173e43;
+      --footer-right-bg: #eae2da;
+
+      --accent-red: #c28e8e;
+      --accent-blue: #173e43;
+      --flag-blue-tint: #d0dce6;
+      --flag-red-tint: #e4cecb;
+      --flag-white-tint: #faf8f4;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--body-bg);
+      color: var(--body-ink);
+      font-family: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Sticky Presentation Toolbar */
+    .presenter-bar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: #12171e;
+      color: #f3f4f6;
+      padding: 10px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .presenter-bar__title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .tricolor-pill {
+      display: inline-flex;
+      width: 24px;
+      height: 10px;
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .tricolor-pill span:nth-child(1) { flex: 1; background: #1b2e4b; }
+    .tricolor-pill span:nth-child(2) { flex: 1; background: #faf8f4; }
+    .tricolor-pill span:nth-child(3) { flex: 1; background: #7c242d; }
+
+    .btn-group {
+      display: inline-flex;
+      background: rgba(255,255,255,0.08);
+      padding: 3px;
+      border-radius: 999px;
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+    .p-btn {
+      border: 0;
+      background: transparent;
+      color: rgba(255,255,255,0.72);
+      font-family: inherit;
+      font-size: 11.5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .p-btn:hover { color: #fff; }
+    .p-btn.active {
+      background: #fff;
+      color: #12171e;
+      font-weight: 500;
+    }
+
+    /* Concept Banner Strip (shows what makes the active concept unique) */
+    .concept-note {
+      background: #1b222c;
+      color: rgba(255,255,255,0.82);
+      padding: 8px 22px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .concept-note strong { color: #fff; font-weight: 500; }
+
+    /* Top 4px French Selvedge Strip (visible in Linen & Gallery themes) */
+    .selvedge-bar {
+      display: none;
+      height: 4px;
+      width: 100%;
+    }
+    body[data-theme="linen"] .selvedge-bar,
+    body[data-theme="gallery"] .selvedge-bar {
+      display: flex;
+    }
+    .selvedge-bar span:nth-child(1) { flex: 1; background: var(--accent-blue); }
+    .selvedge-bar span:nth-child(2) { flex: 1; background: #faf8f4; }
+    .selvedge-bar span:nth-child(3) { flex: 1; background: var(--accent-red); }
+
+    /* ============================================================
+       CLW HEADER
+       ============================================================ */
+    .clw-header {
+      background: var(--header-bg);
+      color: var(--header-text);
+      border-bottom: 1px solid var(--header-border);
+      padding: 28px 40px 24px;
+      position: relative;
+      transition: all 0.35s ease;
+    }
+    /* Double hairline bottom border for Atelier */
+    body[data-theme="atelier"] .clw-header {
+      border-bottom: 3px double var(--header-border);
+    }
+
+    .clw-header__inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+    .clw-lang {
+      position: absolute;
+      right: 0;
+      top: 4px;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      color: var(--header-muted);
+    }
+
+    .clw-logo {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+      position: relative;
+    }
+
+    .clw-mark {
+      position: relative;
+      width: 142px;
+      height: 54px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid rgba(27, 46, 75, 0.16);
+      transition: all 0.3s ease;
+    }
+    .clw-mark__seg:nth-child(1) { background: var(--flag-blue-tint); }
+    .clw-mark__seg:nth-child(2) { background: var(--flag-white-tint); }
+    .clw-mark__seg:nth-child(3) { background: var(--flag-red-tint); }
+
+    .clw-mark__letters {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+      font-size: 32px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      padding-left: 0.18em;
+      color: #141920;
+    }
+
+    /* Theme 1 (Red Header) -> Clean white framed logo */
+    body[data-theme="burgundy"] .clw-header .clw-mark {
+      background: transparent;
+      border: 1px solid rgba(250, 247, 242, 0.42);
+    }
+    body[data-theme="burgundy"] .clw-header .clw-mark__seg { background: transparent; }
+    body[data-theme="burgundy"] .clw-header .clw-mark__letters { color: #faf7f2; }
+
+    /* Theme 4 (Atelier) -> Classical Double-Line Emblem + Wax Seal Dot */
+    body[data-theme="atelier"] .clw-header .clw-mark {
+      border: 1px solid #182b49;
+      outline: 1px solid rgba(24, 43, 73, 0.45);
+      outline-offset: 3px;
+      border-radius: 0;
+    }
+    body[data-theme="atelier"] .clw-header .clw-mark__letters {
+      color: #182b49;
+    }
+    .wax-seal {
+      display: none;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #8b2635;
+      box-shadow: 0 0 0 2px #f7f3ea, 0 0 0 3px rgba(139, 38, 53, 0.45);
+      margin: 2px auto -2px;
+    }
+    body[data-theme="atelier"] .wax-seal {
+      display: block;
+    }
+
+    .clw-tagline {
+      font-size: 10px;
+      letter-spacing: 0.24em;
+      color: var(--header-muted);
+      text-transform: uppercase;
+    }
+    body[data-theme="atelier"] .clw-tagline {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      color: #8b2635;
+    }
+
+    .clw-nav {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 36px;
+    }
+    .clw-nav a {
+      color: var(--header-text);
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .clw-nav a span {
+      opacity: 0.72;
+      font-size: 11.5px;
+      margin-left: 4px;
+    }
+    .clw-nav a:hover,
+    .clw-nav a.is-active {
+      border-bottom-color: var(--accent-red);
+    }
+    body[data-theme="burgundy"] .clw-nav a:hover,
+    body[data-theme="burgundy"] .clw-nav a.is-active {
+      border-bottom-color: #faf7f2;
+    }
+
+    /* ============================================================
+       CLW MAIN SECTIONS
+       ============================================================ */
+    .band {
+      padding: 64px 40px;
+      transition: background-color 0.35s ease;
+    }
+    .band--hero { background: var(--body-bg); padding-top: 72px; padding-bottom: 64px; }
+    .band--houses { background: var(--band-houses-bg); }
+    .band--system { background: var(--band-system-bg); padding-bottom: 78px; }
+
+    .clw-container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .clw-hero {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .tricolor-rule {
+      display: inline-flex;
+      width: 54px;
+      height: 2px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    .tricolor-rule span:nth-child(1) { flex: 1; background: var(--accent-blue); }
+    .tricolor-rule span:nth-child(2) { flex: 1; background: #ded7cd; }
+    .tricolor-rule span:nth-child(3) { flex: 1; background: var(--accent-red); }
+
+    .clw-eyebrow {
+      margin: 0 0 14px;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--accent-red);
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    body[data-theme="atelier"] .clw-eyebrow {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: none;
+    }
+
+    .clw-hero h1 {
+      margin: 0 0 18px;
+      font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 500;
+      line-height: 1.24;
+      letter-spacing: 0.04em;
+      color: var(--body-ink);
+    }
+    .clw-hero p {
+      margin: 0 auto 28px;
+      max-width: 600px;
+      font-size: 14px;
+      line-height: 1.95;
+      letter-spacing: 0.03em;
+      color: var(--body-muted);
+    }
+    .clw-btn-row {
+      display: inline-flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .clw-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 26px;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: all 0.25s ease;
+    }
+    .clw-btn--primary {
+      background: var(--accent-blue);
+      color: #faf8f4;
+      border: 1px solid var(--accent-blue);
+    }
+    body[data-theme="atelier"] .clw-btn--primary {
+      background: #8b2635;
+      border-color: #8b2635;
+      border-radius: 0;
+    }
+    .clw-btn--primary:hover {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+    .clw-btn--ghost {
+      background: transparent;
+      color: var(--body-ink);
+      border: 1px solid var(--body-line);
+    }
+    body[data-theme="atelier"] .clw-btn--ghost {
+      border-color: #182b49;
+      border-radius: 0;
+    }
+    .clw-btn--ghost:hover {
+      border-color: var(--accent-red);
+      color: var(--accent-red);
+    }
+
+    /* Section Header inside Houses Band */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 26px;
+      font-weight: 500;
+      color: var(--body-ink);
+      letter-spacing: 0.04em;
+    }
+    .sec-head span {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--body-muted);
+      text-transform: uppercase;
+    }
+
+    /* Houses Editorial Cards */
+    .houses-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .house-card {
+      background: var(--body-card);
+      border: 1px solid var(--body-line);
+      padding: 28px 26px;
+      border-radius: 3px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      position: relative;
+      transition: all 0.25s ease;
+    }
+    .house-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-red);
+    }
+
+    /* Sabre Gallery Theme: Brand-specific interactive top bar & Bistrot color dots */
+    .brand-dots {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .brand-dots i {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    body[data-theme="gallery"] .brand-dots { display: flex; }
+    body[data-theme="gallery"] .house-card {
+      border-top-width: 3px;
+    }
+    body[data-theme="gallery"] .house-card--sabre { border-top-color: #c63a2e; }
+    body[data-theme="gallery"] .house-card--sabre:hover { border-color: #c63a2e; box-shadow: 0 10px 28px rgba(198, 58, 46, 0.08); }
+    body[data-theme="gallery"] .house-card--pillivuyt { border-top-color: #b5945b; }
+    body[data-theme="gallery"] .house-card--pillivuyt:hover { border-color: #b5945b; box-shadow: 0 10px 28px rgba(181, 148, 91, 0.1); }
+    body[data-theme="gallery"] .house-card--opinel { border-top-color: #2b547e; }
+    body[data-theme="gallery"] .house-card--opinel:hover { border-color: #2b547e; box-shadow: 0 10px 28px rgba(43, 84, 126, 0.08); }
+
+    /* Atelier Theme: Double Hairline Classical Card Frame */
+    body[data-theme="atelier"] .house-card {
+      border-radius: 0;
+      border: 1px solid #cfc6b5;
+      outline: 1px solid #e3dccf;
+      outline-offset: -5px;
+      padding: 32px 28px;
+    }
+    body[data-theme="atelier"] .house-card:hover {
+      border-color: #8b2635;
+      outline-color: rgba(139, 38, 53, 0.3);
+    }
+
+    .house-card__origin {
+      font-size: 10.5px;
+      letter-spacing: 0.2em;
+      color: var(--accent-red);
+      text-transform: uppercase;
+    }
+    .house-card h3 {
+      margin: 6px 0 0;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 27px;
+      font-weight: 500;
+      color: var(--body-ink);
+    }
+    .house-card p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.85;
+      color: var(--body-muted);
+    }
+
+    /* Visual System Explanation Card */
+    .system-panel {
+      background: var(--body-card);
+      border: 1px solid var(--body-line);
+      border-radius: 4px;
+      padding: 26px 30px;
+    }
+    body[data-theme="atelier"] .system-panel {
+      border-radius: 0;
+      border: 1px solid #cfc6b5;
+      outline: 1px solid #e3dccf;
+      outline-offset: -5px;
+    }
+    .system-panel__head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--body-line);
+    }
+    .system-panel__head h4 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--body-ink);
+    }
+    .system-panel__head span {
+      font-size: 12px;
+      color: var(--body-muted);
+    }
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .swatch__chip {
+      width: 44px;
+      height: 44px;
+      border-radius: 3px;
+      flex-shrink: 0;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    .swatch__info strong {
+      display: block;
+      font-size: 12.5px;
+      color: var(--body-ink);
+      font-weight: 500;
+    }
+    .swatch__info span {
+      display: block;
+      font-size: 11px;
+      color: var(--body-muted);
+      margin-top: 2px;
+    }
+
+    /* ============================================================
+       CLW FOOTER (BOTTOM BLUE LEFT + WARM BEIGE RIGHT)
+       ============================================================ */
+    .clw-footer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 520px;
+    }
+    .clw-footer__left {
+      background: var(--footer-left-bg);
+      color: var(--footer-left-text);
+      padding: 44px 56px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background-color 0.35s ease;
+    }
+    .clw-footer__right {
+      background: var(--footer-right-bg);
+      color: var(--footer-right-text);
+      padding: 44px 56px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background-color 0.35s ease;
+    }
+
+    .clw-footer__logo {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+    .clw-mark--footer {
+      width: 116px;
+      height: 44px;
+      border: 1px solid rgba(255,255,255,0.28);
+    }
+    .clw-mark--footer .clw-mark__seg:nth-child(1) { background: rgba(255,255,255,0.12); }
+    .clw-mark--footer .clw-mark__seg:nth-child(2) { background: rgba(255,255,255,0.22); }
+    .clw-mark--footer .clw-mark__seg:nth-child(3) { background: rgba(168, 60, 70, 0.45); }
+    .clw-mark--footer .clw-mark__letters {
+      font-size: 25px;
+      color: #ffffff;
+    }
+
+    .footer-houses-title {
+      margin: 0 0 22px;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+    }
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .footer-list a {
+      text-decoration: none;
+      color: inherit;
+      font-size: 14px;
+      letter-spacing: 0.03em;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      opacity: 0.9;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .footer-list a::before {
+      content: "›";
+      font-size: 16px;
+      opacity: 0.65;
+    }
+    .footer-list a:hover {
+      opacity: 1;
+      transform: translateX(3px);
+    }
+
+    .footer-group { margin-bottom: 36px; }
+    .footer-group__label {
+      margin: 0 0 18px;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: var(--footer-right-muted);
+      text-transform: uppercase;
+    }
+    .footer-city {
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--footer-right-text);
+      letter-spacing: 0.04em;
+    }
+    .footer-bottom {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--footer-left-line);
+      font-size: 12px;
+      color: var(--footer-left-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .clw-footer__right .footer-bottom {
+      border-top-color: var(--footer-right-line);
+      color: var(--footer-right-muted);
+    }
+    .back-top {
+      color: inherit;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 4px 8px;
+    }
+
+    @media (max-width: 900px) {
+      .houses-strip { grid-template-columns: 1fr; }
+      .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .clw-footer { grid-template-columns: 1fr; }
+      .clw-footer__left, .clw-footer__right { padding: 36px 28px; }
+      .clw-header { padding: 22px 20px; }
+      .clw-lang { position: static; margin-bottom: 12px; }
+      .band { padding: 48px 20px; }
+    }
+  </style>
+</head>
+<body data-theme="linen" id="top">
+
+  <!-- Presentation Switcher -->
+  <div class="presenter-bar">
+    <div class="presenter-bar__title">
+      <span class="tricolor-pill"><span></span><span></span><span></span></span>
+      <strong>CLW 视觉体系提案 · 4 套风格一键切换</strong>
+    </div>
+    <div class="btn-group" aria-label="设计方向切换">
+      <button class="p-btn" data-set-theme="burgundy">方案 1 · 纵向法国旗（酒红顶栏）</button>
+      <button class="p-btn active" data-set-theme="linen">方案 2 · 法式亚麻织边（淡彩三色）</button>
+      <button class="p-btn" data-set-theme="gallery">方案 3 · Sabre 色彩画廊</button>
+      <button class="p-btn" data-set-theme="atelier">方案 4 · 巴黎百年工坊画册</button>
+      <button class="p-btn" data-set-theme="original">对比 · 当前原版</button>
+    </div>
+  </div>
+  <div class="concept-note" id="conceptNote">
+    <strong>方案 2 · 法式亚麻织边</strong> — 顶边 4px 蓝白红织带 + 原淡彩 CLW Logo + 正文淡雾蓝 / 淡陶土粉轻盈交替 + 页脚海军蓝与浅米收尾。
+  </div>
+
+  <!-- 4px French Selvedge Edge (Linen & Gallery) -->
+  <div class="selvedge-bar"><span></span><span></span><span></span></div>
+
+  <!-- HEADER -->
+  <header class="clw-header">
+    <div class="clw-header__inner">
+      <div class="clw-lang">中 / EN</div>
+      <a class="clw-logo" href="#top">
+        <div class="clw-mark">
+          <span class="clw-mark__seg"></span>
+          <span class="clw-mark__seg"></span>
+          <span class="clw-mark__seg"></span>
+          <span class="clw-mark__letters">CLW</span>
+        </div>
+        <span class="wax-seal" aria-hidden="true"></span>
+        <span class="clw-tagline">MAISON DE TABLE · DEPUIS 2015</span>
+      </a>
+      <nav class="clw-nav" aria-label="主导航">
+        <a href="#about">关于 <span>ABOUT</span></a>
+        <a class="is-active" href="#brands">品牌 <span>BRANDS</span></a>
+        <a href="#services">服务 <span>SERVICES</span></a>
+        <a href="#showroom">展厅 <span>SHOWROOM</span></a>
+        <a href="#contact">联系 <span>CONTACT</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BAND 1: HERO -->
+  <section class="band band--hero">
+    <div class="clw-container">
+      <div class="clw-hero">
+        <div class="tricolor-rule"><span></span><span></span><span></span></div>
+        <p class="clw-eyebrow">Maison de Table · Paris to Chengdu</p>
+        <h1>源自法国的餐桌艺术<br>连接经典器皿与当代生活</h1>
+        <p>CLW 常陆屋深耕欧洲餐桌器皿领域，携手 Sabre Paris、Pillivuyt、Opinel、Moutet 等代表性法国与欧洲百年工坊，将法式色彩美学与日常仪式感带入中国买手零售与品质餐饮空间。</p>
+        <div class="clw-btn-row">
+          <a class="clw-btn clw-btn--primary" href="#footer">探索品牌 HOUSES →</a>
+          <a class="clw-btn clw-btn--ghost" href="#contact">预约展厅 SHOWROOM</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 2: HOUSES -->
+  <section class="band band--houses" id="brands">
+    <div class="clw-container">
+      <div class="sec-head">
+        <h2>代表合作品牌 · Maisons</h2>
+        <span>SELECTED FRENCH &amp; EUROPEAN HOUSES</span>
+      </div>
+      <div class="houses-strip">
+        <article class="house-card house-card--sabre">
+          <div>
+            <span class="house-card__origin">FRANCE · PARIS</span>
+            <h3>Sabre Paris</h3>
+            <div class="brand-dots" title="Sabre Bistrot 代表色">
+              <i style="background:#c63a2e"></i>
+              <i style="background:#29528a"></i>
+              <i style="background:#6e7f52"></i>
+              <i style="background:#efe8dc"></i>
+            </div>
+          </div>
+          <p>以巴黎小酒馆文化与丰富色彩闻名的现代餐具品牌，经典 Bistrot 系列兼具法式摩登与日常温度。</p>
+        </article>
+        <article class="house-card house-card--pillivuyt">
+          <div>
+            <span class="house-card__origin">FRANCE · SINCE 1818</span>
+            <h3>Pillivuyt</h3>
+            <div class="brand-dots" title="Pillivuyt 代表色">
+              <i style="background:#f8f6f0"></i>
+              <i style="background:#b5945b"></i>
+              <i style="background:#2a3748"></i>
+            </div>
+          </div>
+          <p>法国百年陶瓷世家，以温润象牙白釉色与出色耐热工艺见长，深受法式餐厅与家庭餐桌信赖。</p>
+        </article>
+        <article class="house-card house-card--opinel">
+          <div>
+            <span class="house-card__origin">FRANCE · SAVOIE &amp; ORTHEZ</span>
+            <h3>Opinel &amp; Moutet</h3>
+            <div class="brand-dots" title="Opinel & Moutet 代表色">
+              <i style="background:#a0693c"></i>
+              <i style="background:#2b547e"></i>
+              <i style="background:#8f3a36"></i>
+            </div>
+          </div>
+          <p>从萨瓦手工餐刀到法国西南提花织布，构筑完整且富有法式生活气息的餐桌器皿组合。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 3: SYSTEM SWATCHES -->
+  <section class="band band--system">
+    <div class="clw-container">
+      <div class="system-panel">
+        <div class="system-panel__head">
+          <h4 id="sysTitle">当前方案视觉体系色卡 · 法式亚麻织边</h4>
+          <span id="sysSub">顶边三色织带 + 淡雾蓝 / 淡陶土粉交替 + 页脚海军蓝与暖浅米</span>
+        </div>
+        <div class="swatches" id="swatchGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="clw-footer" id="footer">
+    <div class="clw-footer__left">
+      <div>
+        <div class="clw-footer__logo">
+          <div class="clw-mark clw-mark--footer">
+            <span class="clw-mark__seg"></span>
+            <span class="clw-mark__seg"></span>
+            <span class="clw-mark__seg"></span>
+            <span class="clw-mark__letters">CLW</span>
+          </div>
+          <span class="clw-tagline" style="color:var(--footer-left-muted)">MAISON DE TABLE · DEPUIS 2015</span>
+        </div>
+
+        <h2 class="footer-houses-title">品牌 Houses</h2>
+        <ul class="footer-list">
+          <li><a href="javascript:void(0)">Sabre</a></li>
+          <li><a href="javascript:void(0)">Studio M'</a></li>
+          <li><a href="javascript:void(0)">Moutet</a></li>
+          <li><a href="javascript:void(0)">Opinel</a></li>
+          <li><a href="javascript:void(0)">FILT 1860</a></li>
+          <li><a href="javascript:void(0)">Pillivuyt</a></li>
+          <li><a href="javascript:void(0)">La Galine</a></li>
+          <li><a href="javascript:void(0)">Roger Orfèvre</a></li>
+          <li><a href="javascript:void(0)">Cuivres de France</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>成都常陆屋商贸有限公司 · CLW · 世界餐桌与生活艺术</span>
+      </div>
+    </div>
+
+    <div class="clw-footer__right" id="contact">
+      <div>
+        <div class="footer-group">
+          <p class="footer-group__label">浏览 EXPLORE</p>
+          <ul class="footer-list">
+            <li><a href="javascript:void(0)">关于 About</a></li>
+            <li><a href="javascript:void(0)">品牌 Brands</a></li>
+            <li><a href="javascript:void(0)">服务 Services</a></li>
+            <li><a href="javascript:void(0)">展厅 Showroom</a></li>
+            <li><a href="javascript:void(0)">联系 Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <p class="footer-group__label">联系 CONTACT</p>
+          <ul class="footer-list">
+            <li><a href="javascript:void(0)">留言 Enquiry</a></li>
+            <li><a href="javascript:void(0)">预约到访</a></li>
+          </ul>
+          <p class="footer-city">成都 Chengdu · 中文 / English / Français</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CLW · 隐私政策 · 条款</span>
+        <a class="back-top" href="#top" aria-label="返回顶部">^</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const THEMES = {
+      burgundy: {
+        note: '<strong>方案 1 · 纵向法国旗</strong> — 顶部酒红（#7C242D）→ 中间象牙白（#FAF8F4）→ 页脚左栏法式藏蓝（#1B2E4B）+ 右栏浅米，整页纵向展开法国三色。',
+        title: '当前方案色卡 · 纵向法国旗（巴黎 Bistrot 经典）',
+        sub: '酒红顶栏 + 象牙白正文 + 海军蓝与暖浅米页脚',
+        swatches: [
+          { hex: '#7C242D', name: '法式酒红（顶栏）', desc: '#7C242D · 呼应国旗红 & Sabre' },
+          { hex: '#FAF8F4', name: '象牙米白（正文）', desc: '#FAF8F4 · 呼应国旗白' },
+          { hex: '#1B2E4B', name: '法式海军蓝（底栏左）', desc: '#1B2E4B · 呼应国旗蓝' },
+          { hex: '#EAE2DA', name: '暖沙浅米（底栏右）', desc: '#EAE2DA · 法式亚麻过渡' }
+        ]
+      },
+      linen: {
+        note: '<strong>方案 2 · 法式亚麻织边</strong> — 顶边 4px 蓝白红织带 + 原淡彩 CLW Logo + 正文淡雾蓝 / 淡陶土粉轻盈交替 + 页脚海军蓝与浅米收尾。',
+        title: '当前方案色卡 · 法式亚麻织边（淡彩三色）',
+        sub: '最贴合原淡彩 CLW Logo，温柔通透、百搭彩色餐具摄影',
+        swatches: [
+          { hex: '#EDF1F5', name: '法式淡雾蓝（品牌区）', desc: '#EDF1F5 · 轻盈呼吸感色带' },
+          { hex: '#FAF8F4', name: '暖象牙白（主画布）', desc: '#FAF8F4 · 顶栏与首屏底色' },
+          { hex: '#F6EEEC', name: '淡陶土粉（内容区）', desc: '#F6EEEC · 呼应 Logo 浅红块' },
+          { hex: '#1E3352', name: '法式海军蓝（底栏左）', desc: '#1E3352 · 压住整页重心' }
+        ]
+      },
+      gallery: {
+        note: '<strong>方案 3 · Sabre 色彩画廊</strong> — 极净白画布 + 藏蓝骨架守住法国身份，每个品牌卡片顶部带出各自代表色（Sabre 朱砂红、Pillivuyt 瓷金、Moutet 巴斯克蓝）并展示 Sabre 色点。',
+        title: '当前方案色卡 · Sabre 色彩画廊（藏蓝白骨 + 品牌色）',
+        sub: '不与 Sabre 彩色餐具图打架，突出买手集合平台专业度',
+        swatches: [
+          { hex: '#FFFFFF', name: '画廊纯白（主画布）', desc: '#FFFFFF · 对标 Sabre 官网留白' },
+          { hex: '#182B49', name: '法式藏蓝（骨架文字）', desc: '#182B49 · 品牌区与主按钮' },
+          { hex: '#C63A2E', name: 'Sabre 朱砂红（点睛）', desc: '#C63A2E · 活力法式餐具色' },
+          { hex: '#F2ECE4', name: '浅沙米（底栏右）', desc: '#F2ECE4 · 柔和法式余韵' }
+        ]
+      },
+      atelier: {
+        note: '<strong>方案 4 · 巴黎百年工坊画册</strong> — 暖宣纸白（#F7F3EA）+ 古典双细线框贯穿 Logo 与卡片 + 极克制的一滴“火漆封蜡红（#8B2635）”点睛。',
+        title: '当前方案色卡 · 巴黎百年工坊画册（Buly / 左岸藏书风）',
+        sub: '双细线框统一 Logo 与整站，最凸显 1818/1860 百年工坊厚重感',
+        swatches: [
+          { hex: '#F7F3EA', name: '法式宣纸白（主底色）', desc: '#F7F3EA · 百年画册纸张质感' },
+          { hex: '#182B49', name: '午夜墨蓝（线框与字）', desc: '#182B49 · 古典沉稳排版' },
+          { hex: '#8B2635', name: '火漆封蜡红（印章点睛）', desc: '#8B2635 · 仅用于印章与主 CTA' },
+          { hex: '#152338', name: '深墨海军蓝（底栏左）', desc: '#152338 · 经典法式收尾' }
+        ]
+      },
+      original: {
+        note: '<strong>对比 · 当前原版</strong> — 浅米白顶栏 + 深青绿页脚（偏绿调，与法国国旗蓝红呼应度较弱）。',
+        title: '当前原版色卡（参照对比）',
+        sub: '点击上方按钮可实时对比 4 套法式三色升级方案',
+        swatches: [
+          { hex: '#FAF8F4', name: '原版浅米顶栏', desc: '#FAF8F4' },
+          { hex: '#173E43', name: '原版深青绿页脚', desc: '#173E43 · 偏绿而非法国蓝' },
+          { hex: '#EAE2DA', name: '原版暖浅米', desc: '#EAE2DA' },
+          { hex: '#E4CECB', name: '原版淡粉块', desc: '#E4CECB' }
+        ]
+      }
+    };
+
+    function applyTheme(key) {
+      document.body.dataset.theme = key;
+      const cfg = THEMES[key];
+      document.getElementById('conceptNote').innerHTML = cfg.note;
+      document.getElementById('sysTitle').textContent = cfg.title;
+      document.getElementById('sysSub').textContent = cfg.sub;
+      document.getElementById('swatchGrid').innerHTML = cfg.swatches.map(s => `
+        <div class="swatch">
+          <div class="swatch__chip" style="background:${s.hex}"></div>
+          <div class="swatch__info">
+            <strong>${s.name}</strong>
+            <span>${s.desc}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('[data-set-theme]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-set-theme]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyTheme(btn.dataset.setTheme);
+      });
+    });
+
+    applyTheme('linen');
+  </script>
+</body>
+</html>
