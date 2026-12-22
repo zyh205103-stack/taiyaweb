@@ -2477,46 +2477,40 @@ body.is-member-modal {
 }
 
 
-/* Events page editorial 3-photo bento: tall facade left + 2 stacked horizontals right */
-.events-bento {
+/* Events page editorial 1-left + 2-right mosaic */
+.events-mosaic {
   order: 2;
   display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.38fr);
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
   gap: 16px;
   align-items: stretch;
-  margin: 0;
+  width: 100%;
 }
 
-.events-bento figure {
+.events-mosaic figure {
   margin: 0;
   overflow: hidden;
-  border-radius: 2px;
-  background: #f0eee8;
+  background: #f4f3ee;
 }
 
-.events-bento__left {
-  height: 100%;
-}
-
-.events-bento__left img {
+.events-mosaic__main img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
   display: block;
 }
 
-.events-bento__right {
+.events-mosaic__side {
   display: grid;
   grid-template-rows: 1fr 1fr;
   gap: 16px;
 }
 
-.events-bento__right figure {
+.events-mosaic__side figure {
   aspect-ratio: 16 / 9;
 }
 
-.events-bento__right img {
+.events-mosaic__side img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2524,16 +2518,12 @@ body.is-member-modal {
 }
 
 @media (max-width: 720px) {
-  .events-bento {
+  .events-mosaic {
     grid-template-columns: 1fr;
     gap: 12px;
   }
 
-  .events-bento__left {
-    max-height: 360px;
-  }
-
-  .events-bento__right {
+  .events-mosaic__side {
     gap: 12px;
   }
 }
