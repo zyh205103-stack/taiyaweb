@@ -174,7 +174,10 @@
   }
 
   var pages = {'brands.html':brands,'services.html':servicesOverview,'service-events.html':events,'service-social.html':social,'service-ecommerce.html':ecommerce,'service-b2b.html':b2b,'service-shooting.html':shooting,'about.html':about,'index.html':home};
-  function run(){ if(pages[page]) pages[page](); }
+  function run(){
+    var handler = pages[page] || (document.getElementById('hero-title') ? home : null);
+    if (handler) handler();
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();
