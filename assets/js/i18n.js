@@ -198,7 +198,7 @@
   "Retailer / distributor": "零售商 / 经销商",
   "Brand owner / China representation": "品牌方 / 寻求中国区授权",
   "BRAND FLAGSHIP STORE": "品牌旗舰店",
-  "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "面向欧洲品牌授权合作、高端零售及酒店项目垂询，欢迎致电或留言。支持中、英、法三语直接对接管理层。",
+  "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "面向欧洲品牌授权合作、高端零售及酒店项目垂询，欢迎致电或留言。",
   "Brand owner / maker": "品牌方 / 制造商",
   "MESSAGE": "留言",
   "Designer / architect": "设计师 / 建筑师",
