@@ -2440,3 +2440,38 @@ body.is-member-modal {
     max-height: 210px !important;
   }
 }
+
+
+/* Editorial text-first, image-below layout (GANGAN STUDIO reference rhythm) */
+.service-detail > .container {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-detail__grid {
+  order: 1;
+  margin-top: 0 !important;
+  margin-bottom: 36px !important;
+}
+
+.service-detail__media {
+  order: 2;
+  margin-top: 0 !important;
+  margin-bottom: 24px !important;
+}
+
+.service-detail__gallery,
+.social-gallery {
+  order: 3;
+  margin-top: 0 !important;
+}
+
+@media (max-width: 720px) {
+  .service-detail__grid {
+    margin-bottom: 24px !important;
+  }
+
+  .service-detail__media {
+    margin-bottom: 16px !important;
+  }
+}
