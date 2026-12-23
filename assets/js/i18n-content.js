@@ -51,7 +51,7 @@
       '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
       '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
       '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
-      '商业摄影 / 餐桌造型 / 季度大片 / 视觉规范'
+      '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系'
     ];
     items.forEach(function (el, i) { var p = el.querySelector('.service-entry__copy p'); if (p && descriptions[i]) p.textContent = descriptions[i]; });
     text('.page-hero__copy', '欧洲餐具品牌中国全案管理。');
@@ -130,8 +130,8 @@
   function shooting() {
     servicePage({
       eyebrow:'服务 / 视觉中心', title:'视觉中心',
-      copy:'商业摄影 / 餐桌造型 / 季度大片',
-      sections:'<span class="service-detail__badge">Visual Studio</span><h2>内部视觉制片</h2><p>产品静物 / 材质细节 / 季度大片 / 全渠道统一交付。</p>',
+      copy:'商业摄影 / 餐桌美学 / 节日企划',
+      sections:'<span class="service-detail__badge">Visual Studio</span><h2>内部视觉制片</h2><p>产品静物 / 材质细节 / 节日企划 / 全渠道统一交付。</p>',
       aside:'<span class="service-detail__badge">内部自持</span><p class="micro-label">概要</p><h3>独立视觉制片</h3><p>专属服务 TAIYA 合作品牌。</p><div class="platform-row"><span class="platform-chip">商业摄影</span><span class="platform-chip">视觉指导</span><span class="platform-chip">标准交付</span></div><a class="text-link" href="index.html#contact">制片垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
       cross:'<div><p class="eyebrow">下一个服务</p><h2>活动展会</h2><p>国际展会 / 主题活动 / 私享沙龙</p></div><a class="text-link" href="service-events.html"><span>查看活动展会</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
@@ -153,7 +153,7 @@
   function home() {
     set('#contact-title', '汇聚世界器物<br>丰盈一方餐桌<br>深耕长期合作<br>相伴同行');
     text('.home-intro__statement', '从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。');
-    set('#brands-title', '重点合作品牌<br>共筑一张温暖餐桌');
+    set('#brands-title', '甄选全球品牌<br>共筑温暖餐桌');
     var brandsIntro = document.querySelector('.brands-head p');
     if (brandsIntro) brandsIntro.textContent = '精选欧洲及国际餐具品牌，让经典器物走进当代日常餐桌。';
     var heroFoot = document.querySelectorAll('.hero-foot span');
@@ -164,7 +164,7 @@
       '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
       '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
       '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
-      '商业摄影 / 餐桌造型 / 季度大片 / 视觉规范'
+      '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系'
     ];
     document.querySelectorAll('.scope-row__desc').forEach(function (el, i) { if (scopeDesc[i]) el.textContent = scopeDesc[i]; });
     var brandDesc = ['Cutipol 于 1920 年成立，起源于葡萄牙幽静的里斯本，是一家专注手工餐具的百年老店。','葡萄牙手工陶瓷，以极简线条，演绎地中海的克制与浪漫。','50 余年意大利手工陶瓷，沉浸式托斯卡纳生活美学。','源自意大利托斯卡纳，以鲜活色彩与手绘工艺，融合传统意式匠心与现代餐桌美学。','始于 1930 年的法国百年密封罐品牌，以匠心封存食物本味与法式生活美学。','土耳其手工搪瓷品牌 KAPKA，用鲜活缤纷的手绘设计，把相聚的喜悦带到餐桌。'];
@@ -172,7 +172,7 @@
     var aboutPs = document.querySelectorAll('.about-copy > p');
     if (aboutPs[0]) aboutPs[0].textContent = 'TAIYA home 总部设于成都，专注与欧洲及国际餐具品牌建立长期合作。';
     if (aboutPs[1]) aboutPs[1].textContent = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
-    set('#about-title','一座联结<br>欧洲与中国的<br>美学桥梁');
+    set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
   }
 
