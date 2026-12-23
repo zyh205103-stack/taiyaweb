@@ -157,62 +157,13 @@
     "teaser_fr": "Le design visuel e-commerce permet d'adapter les images aux produits et de conférer de la chaleur au design."
   }
 ];
-  var modal = document.querySelector('[data-member-modal]');
-  if (!modal) return;
-  var panel = modal.querySelector('.member-modal__panel');
-  var photo = modal.querySelector('[data-member-photo]');
-  var nameEl = modal.querySelector('[data-member-name]');
-  var roleEl = modal.querySelector('[data-member-role]');
-  var metaEl = modal.querySelector('[data-member-meta]');
-  var bioEl = modal.querySelector('[data-member-bio]');
-  var originalBtn = modal.querySelector('[data-member-original-toggle]');
-  var originalBox = modal.querySelector('[data-member-original]');
-  var originalBio = modal.querySelector('[data-member-bio-zh]');
-  var prevBtn = modal.querySelector('[data-member-prev]');
-  var nextBtn = modal.querySelector('[data-member-next]');
-  var roleZh = {"Founder": "创始人","Tmall Store Manager": "天猫运营店长","Photographer": "摄影师","Content & Visual Planning": "内容视觉策划","IT Sales": "IT业务销售","Finance": "财务","E-Commerce Warehousing": "电商仓储","IT Sourcing & Home Channel Sales": "IT采购和家居渠道销售","New Media Operations": "新媒体运营","E-Commerce Design": "电商设计","To be confirmed": "待确认"};
-  var roleFr = {"Founder": "Fondatrice","Tmall Store Manager": "Responsable de boutique Tmall","Photographer": "Photographe","Content & Visual Planning": "Contenu & direction visuelle","IT Sales": "Ventes IT","Finance": "Finance","E-Commerce Warehousing": "Logistique e-commerce","IT Sourcing & Home Channel Sales": "Achats IT & ventes canal maison","New Media Operations": "Opérations médias sociaux","E-Commerce Design": "Design e-commerce","To be confirmed": "À confirmer"};
-  var current = 0;
-  var lastTrigger = null;
-
   function language() {
-    return (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
-  }
-
-  function fillBio(el, text) {
-    el.innerHTML = '';
-    (text || '').split('\n').forEach(function (line) {
-      if (!line.trim()) return;
-      var p = document.createElement('p');
-      p.textContent = line;
-      el.appendChild(p);
-    });
-  }
-
-  function render(index) {
-    current = (index + members.length) % members.length;
-    var m = members[current];
-    var lang = language();
-    var primary = lang === 'zh' ? m.zh : (lang === 'fr' ? m.en : m.en);
-    var secondary = lang === 'zh' ? '' : (lang === 'fr' ? '' : m.zh);
-    var bio = lang === 'zh' ? m.bio_zh : (lang === 'fr' ? m.bio_fr : m.bio_en);
-    photo.src = 'assets/images/' + m.img + '?v=9';
-    photo.alt = 'Portrait of ' + primary;
-    nameEl.textContent = primary;
-    if (secondary) {
-      var altName = document.createElement('span');
-      altName.textContent = secondary;
-      nameEl.appendChild(altName);
-    }
-    roleEl.textContent = lang === 'zh' ? (roleZh[m.role] || m.role) : (lang === 'fr' ? (roleFr[m.role] || m.role) : m.role);
-    metaEl.textContent = lang === 'zh' ? (m.joined ? m.joined.replace('Joined ', '') + ' 年加入 / TAIYA home' : 'TAIYA HOME / 上海 · 成都') : (lang === 'fr' ? (m.joined ? m.joined.replace('Joined ', 'Depuis ') + ' / TAIYA home' : 'TAIYA HOME / SHANGHAI · CHENGDU') : (m.joined ? m.joined + ' / TAIYA home' : 'TAIYA home / Shanghai · Chengdu'));
-    bioEl.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
-    var fallbackBio = lang === 'zh' ? '个人介绍待补充。' : (lang === 'fr' ? 'Profil à venir.' : 'Profile to be provided.');
-    fillBio(bioEl, bio || fallbackBio);
-    fillBio(originalBio, m.bio_zh || '个人介绍待补充。');
-    originalBtn.hidden = lang === 'zh';
-    originalBtn.setAttribute('aria-expanded', 'false');
-    originalBox.hidden = true;
+    var saved = localStorage.getItem('taiya-lang');
+    if (saved === 'zh' || saved === 'fr' || saved === 'en') return saved;
+    var docLang = (document.documentElement.lang || '').toLowerCase().split('-')[0];
+    if (docLang === 'zh' || docLang === 'fr') return docLang;
+    var navLang = (navigator.language || '').toLowerCase();
+    return navLang.indexOf('zh') === 0 ? 'zh' : 'en';
   }
 
   function applyLanguageText() {
@@ -234,39 +185,9 @@
       var p = card.querySelector('.team-card__bio');
       var m = members[i];
       if (!p || !m) return;
-      p.textContent = lang === 'zh' ? m.teaser_zh : (lang === 'fr' ? m.teaser_fr : m.teaser_en);
+      p.textContent = lang === 'zh' ? m.bio_zh : (lang === 'fr' ? m.bio_fr : m.bio_en);
     });
   }
 
-  function open(index, trigger) {
-    lastTrigger = trigger || null;
-    render(index);
-    modal.hidden = false;
-    document.body.classList.add('is-member-modal');
-    panel.focus();
-  }
-
-  function close() {
-    modal.hidden = true;
-    document.body.classList.remove('is-member-modal');
-    if (lastTrigger) lastTrigger.focus();
-  }
-
   applyLanguageText();
-  document.querySelectorAll('[data-member-open]').forEach(function (btn) {
-    btn.addEventListener('click', function () { open(Number(btn.getAttribute('data-member-open')), btn); });
-  });
-  originalBtn.addEventListener('click', function () {
-    originalBox.hidden = !originalBox.hidden;
-    originalBtn.setAttribute('aria-expanded', originalBox.hidden ? 'false' : 'true');
-  });
-  modal.querySelectorAll('[data-member-close]').forEach(function (btn) { btn.addEventListener('click', close); });
-  prevBtn.addEventListener('click', function () { render(current - 1); });
-  nextBtn.addEventListener('click', function () { render(current + 1); });
-  document.addEventListener('keydown', function (e) {
-    if (modal.hidden) return;
-    if (e.key === 'Escape') close();
-    if (e.key === 'ArrowLeft') render(current - 1);
-    if (e.key === 'ArrowRight') render(current + 1);
-  });
 })();
