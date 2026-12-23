@@ -1130,7 +1130,12 @@
     "Services": "服务范围",
     "Featured Brands": "重点合作品牌",
     "Table Aesthetics": "餐桌美学",
-    "In Retail Spaces": "实体空间实践"
+    "In Retail Spaces": "实体空间实践",
+    "COMPANY ADDRESS": "公司地址",
+    "INVOICE ADDRESS": "公司地址",
+    "EMAIL": "邮箱",
+    "Media / press": "媒体 / 公关合作",
+    "Corporate gifting / events": "企业礼赠 / 活动合作"
   });
   Object.assign(FR, {
     "Curated European Tableware": "Arts de la table européens",

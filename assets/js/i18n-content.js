@@ -147,7 +147,7 @@
     text('.team-section .eyebrow','团队');
     set('#team-title','品牌背后的人');
     var headP = document.querySelector('.team-section__head > p');
-    if (headP) headP.textContent = '常驻上海与成都，服务欧洲及国际餐具品牌。';
+    if (headP) headP.style.display = 'none';
   }
 
   function home() {
