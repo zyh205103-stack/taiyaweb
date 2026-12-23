@@ -144,7 +144,7 @@
   "E-Commerce": "电子商务",
   "From first meeting": "从第一次见面",
   "TAIYA home partners with European and international tableware brands to build their place in China — from introduction to the shelf, the restaurant table and the home.": "TAIYA home 与欧洲及国际餐具品牌合作，帮助它们在中国建立自己的位置——从第一次接触到货架、餐厅餐桌与家庭。",
-  "Events & Exhibition": "活动与展会",
+  "Events & Exhibition": "活动展会",
   "TBD": "待定",
   "Visual Content Studio": "视觉中心",
   "B2B: Retailers Network": "渠道拓展",
@@ -1094,7 +1094,7 @@
   "about.html": "关于我们 — TAIYA home",
   "brands.html": "我们的品牌 — TAIYA home",
   "services.html": "我们的服务 — TAIYA home",
-  "service-events.html": "活动与展会 — TAIYA home",
+  "service-events.html": "活动展会 — TAIYA home",
   "service-social.html": "社交媒体 — TAIYA home",
   "service-ecommerce.html": "电子商务 — TAIYA home",
   "service-b2b.html": "B2B 零售渠道 — TAIYA home",
@@ -1118,10 +1118,10 @@
   var lang = (saved === 'zh' || saved === 'fr' || saved === 'en') ? saved : (browserLang.indexOf('zh') === 0 ? 'zh' : (browserLang.indexOf('fr') === 0 ? 'fr' : 'en'));
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
   Object.assign(ZH, {
-    "Curated European Tableware": "精选欧洲器物",
-    "For the Contemporary Table": "融入当代餐桌",
-    "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "TAIYA home 专注欧洲及国际餐具品牌在中国的独家代理与长期经营。",
-    "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "国际展会 / 品牌展厅 / 主题快闪 / 买手私宴",
+    "Curated European Tableware": "引介欧洲餐桌美学",
+    "For the Contemporary Table": "重塑中式餐桌仪式",
+    "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。",
+    "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "国际展会 / 品牌展厅 / 主题活动 / 私享沙龙",
     "RED (Xiaohongshu) / Visual Content / Creator Collaborations / Brand Voice": "小红书运营 / 内容视觉 / 达人共创 / 品牌声量",
     "Official Flagships / Digital Merchandising / Gifting / Price Governance": "品牌旗舰店 / 线上陈列 / 礼赠企划 / 价格维护",
     "Department Stores / Concept Boutiques / Luxury Hotels / Fine Dining": "高端百货 / 买手集合店 / 星级酒店 / 精致餐饮",
