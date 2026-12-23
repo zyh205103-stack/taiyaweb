@@ -189,6 +189,8 @@
     if (aboutPs[1]) aboutPs[1].textContent = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
     set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
+    var statPs = document.querySelectorAll('.stat p');
+    if (statPs[3]) statPs[3].innerHTML = 'CUTIPOL、COSTA NOVA、<br>LE PARFAIT 与 KAPKA，品牌旗舰店在营。';
   }
 
   var pages = {'brands.html':brands,'services.html':servicesOverview,'service-events.html':events,'service-social.html':social,'service-ecommerce.html':ecommerce,'service-b2b.html':b2b,'service-shooting.html':shooting,'about.html':about,'index.html':home};
