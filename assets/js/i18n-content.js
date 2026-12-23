@@ -47,9 +47,9 @@
     set('#page-title', '服务范围');
     var items = document.querySelectorAll('.service-entry');
     var descriptions = [
-      '国际展会 / 品牌展厅 / 主题活动 / 私享沙龙',
-      '小红书运营 / 内容视觉 / 达人共创 / 品牌声量',
-      '品牌旗舰店 / 线上陈列 / 礼赠企划 / 价格维护',
+      '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙',
+      '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
+      '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
       '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
       '商业摄影 / 餐桌造型 / 季度大片 / 视觉规范'
     ];
@@ -74,17 +74,17 @@
       copy:'国际展会 / 主题活动 / 私享沙龙',
       sections:'<span class="service-detail__badge">Events &amp; Exhibition</span><h2>品牌展陈与体验</h2><p>策划品牌专属线下展、国际设计展会与餐桌体验活动，完整保留欧洲品牌原生基因，在中国核心商业与艺术空间中建立清晰的线下认知。</p><h2>历年亮相展会</h2><ul><li>进博会 · 上海</li><li>法国领事馆和商务投资署 Art de Vivre · 上海</li><li>设计中国 · 北京</li><li>时尚家居展 · 上海</li><li>Hotelex · 上海</li><li>礼品展 · 广州</li></ul>',
       aside:'<p class="micro-label">概要</p><h3>线下展陈执行</h3><p>国际展会 · 限时空间 · 品牌私宴</p><p class="micro-label" style="margin-top:20px">主要城市</p><p>上海 · 北京 · 广州</p><a class="text-link" href="index.html#contact">活动垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
-      cross:'<div><p class="eyebrow">下一个服务</p><h2>社交媒体</h2><p>小红书运营 / 内容视觉 / 品牌声量</p></div><a class="text-link" href="service-social.html"><span>查看社交媒体</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
+      cross:'<div><p class="eyebrow">下一个服务</p><h2>社交媒体</h2><p>媒体运营 / 内容视觉 / 品牌声量</p></div><a class="text-link" href="service-social.html"><span>查看社交媒体</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
   }
 
   function social() {
     servicePage({
       eyebrow:'服务 / 社交媒体', title:'社交媒体',
-      copy:'小红书运营 / 内容视觉 / 达人共创',
+      copy:'媒体运营 / 内容视觉 / 达人共创',
       sections:'<span class="service-detail__badge">Social Media / RED</span><h2>平台矩阵</h2><p>小红书 / 微博 / 抖音 · 聚焦 Cutipol、Costa Nova 与 KAPKA 的日常餐桌表达。</p>',
       aside:'<p class="micro-label">渠道分布</p><h3>小红书为核心</h3><p>小红书 · 微博 · 抖音</p><div class="platform-row"><span class="platform-chip">小红书 · CUTIPOL</span><span class="platform-chip">小红书 · COSTA NOVA</span><span class="platform-chip">小红书 · KAPKA</span><span class="platform-chip">微博 · CUTIPOL</span><span class="platform-chip">抖音 · CUTIPOL</span></div><a class="text-link" href="index.html#contact">媒体垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
-      cross:'<div><p class="eyebrow">下一个服务</p><h2>电子商务</h2><p>品牌旗舰店 / 线上陈列 / 价格维护</p></div><a class="text-link" href="service-ecommerce.html"><span>查看电子商务</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
+      cross:'<div><p class="eyebrow">下一个服务</p><h2>电子商务</h2><p>旗舰运营 / 商品陈列 / 品牌维护</p></div><a class="text-link" href="service-ecommerce.html"><span>查看电子商务</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
     set('.social-gallery__head', '<p class="eyebrow">小红书精选笔记</p><span class="social-gallery__meta">小红书 / RED</span>');
   }
@@ -92,7 +92,7 @@
   function ecommerce() {
     servicePage({
       eyebrow:'服务 / 电子商务', title:'电子商务',
-      copy:'品牌旗舰店 / 线上陈列 / 价格维护',
+      copy:'旗舰运营 / 商品陈列 / 品牌维护',
       sections:'<span class="service-detail__badge">Brand Flagships</span><h2>官方旗舰空间</h2><p>统一品牌视觉与价格体系，服务中国品质零售客群。</p>',
       aside:'<p class="micro-label">在营店铺</p><h3>4 家品牌旗舰店</h3><p>点击上方品牌卡片，直抵官方线上空间。</p><a class="text-link" href="index.html#contact">电商垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
       cross:'<div><p class="eyebrow">下一个服务</p><h2>渠道拓展</h2><p>高端百货 / 买手集合店 / 星级酒店</p></div><a class="text-link" href="service-b2b.html"><span>查看渠道拓展</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
@@ -160,9 +160,9 @@
     if (heroFoot[0]) heroFoot[0].textContent = 'TAIYA HOME / 品牌组合 2026';
     if (heroFoot[1]) heroFoot[1].textContent = '成都 · 中国';
     var scopeDesc = [
-      '国际展会 / 品牌展厅 / 主题活动 / 私享沙龙',
-      '小红书运营 / 内容视觉 / 达人共创 / 品牌声量',
-      '品牌旗舰店 / 线上陈列 / 礼赠企划 / 价格维护',
+      '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙',
+      '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
+      '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
       '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
       '商业摄影 / 餐桌造型 / 季度大片 / 视觉规范'
     ];
