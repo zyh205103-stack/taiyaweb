@@ -45,16 +45,31 @@
 
   function servicesOverview() {
     set('#page-title', '服务范围');
-    var items = document.querySelectorAll('.service-entry');
-    var descriptions = [
-      '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙',
-      '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
-      '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
-      '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
-      '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系'
-    ];
-    items.forEach(function (el, i) { var p = el.querySelector('.service-entry__copy p'); if (p && descriptions[i]) p.textContent = descriptions[i]; });
     text('.page-hero__copy', '欧洲餐具品牌中国全案管理。');
+    var jumpLabels = ['活动展会', '社交媒体', '电子商务', '渠道拓展', '视觉中心'];
+    document.querySelectorAll('.svc-jump a').forEach(function (a, i) {
+      if (jumpLabels[i]) a.innerHTML = '<span>0' + (i + 1) + '</span> ' + jumpLabels[i];
+    });
+    var blocks = [
+      ['#events', '活动展会', '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙', '历年亮相：进博会 · 法国 Art de Vivre · 设计中国 · 时尚家居展 · Hotelex · 广州礼品展'],
+      ['#social', '社交媒体', '媒体运营 / 内容视觉 / 达人共创 / 品牌声量', '小红书为核心，联动微博与抖音，呈现 Cutipol、Costa Nova 与 KAPKA 的日常餐桌表达。'],
+      ['#ecommerce', '电子商务', '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护', '统一品牌视觉与价格体系，运营 4 家官方品牌旗舰店。'],
+      ['#b2b', '渠道拓展', '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮', '覆盖高端百货、买手集合店、企业礼赠与星级酒店；含胖东来门店空间欧洲餐桌器物合作。'],
+      ['#shooting', '视觉中心', '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系', '内部独立视觉制片团队，专注商业摄影、餐桌美学与全渠道视觉交付。']
+    ];
+    blocks.forEach(function (b) {
+      var sec = document.querySelector(b[0]);
+      if (!sec) return;
+      var t = sec.querySelector('.svc-block__title');
+      var g = sec.querySelector('.svc-block__tags');
+      var n = sec.querySelector('.svc-block__note');
+      if (t) t.textContent = b[1];
+      if (g) g.textContent = b[2];
+      if (n) n.textContent = b[3];
+    });
+    document.querySelectorAll('.tmall-store-card span').forEach(function (el) { el.textContent = '品牌旗舰店'; });
+    document.querySelectorAll('.tmall-store-card small').forEach(function (el) { el.innerHTML = '访问店铺 &#8599;'; });
+    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>与泰亚合作<br>共同构建品牌可能</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicePage(cfg) {

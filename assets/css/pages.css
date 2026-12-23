@@ -2541,3 +2541,245 @@ body.is-member-modal {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+
+/* ==========================================================================
+   Unified single-page compact Services layout (services.html)
+   ========================================================================== */
+.svc-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.svc-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.svc-jump a:hover {
+  color: var(--navy);
+}
+
+.svc-jump span {
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.svc-sections {
+  background: var(--white);
+}
+
+.svc-block {
+  padding: clamp(42px, 5vw, 64px) 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 96px;
+}
+
+.svc-block:first-child {
+  border-top: 0;
+}
+
+.svc-block__head {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 8px 24px;
+  align-items: baseline;
+  margin-bottom: 26px;
+  max-width: 780px;
+}
+
+.svc-block__num {
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+.svc-block__title {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.svc-block__meta {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.svc-block__tags {
+  margin: 0;
+  color: var(--navy);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+}
+
+.svc-block__note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+
+.svc-block__body {
+  padding-left: 76px;
+}
+
+/* Compact Events 1-left + 2-right mosaic */
+.events-mosaic--compact {
+  order: 0;
+  max-width: 680px;
+  gap: 10px;
+}
+
+.events-mosaic--compact .events-mosaic__side {
+  gap: 10px;
+}
+
+/* Compact 4-up image strips (Social 1:1 & Visual Studio 4:3) */
+.svc-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 720px;
+}
+
+.svc-strip--landscape {
+  max-width: 780px;
+}
+
+.svc-strip figure {
+  margin: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--pale-2);
+}
+
+.svc-strip--landscape figure {
+  aspect-ratio: 4 / 3;
+}
+
+.svc-strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Compact E-Commerce 4 flagship cards */
+.svc-flagships {
+  max-width: 820px;
+}
+
+.svc-flagships .tmall-store-card__bar {
+  padding: 12px 12px 14px;
+  gap: 8px;
+}
+
+.svc-flagships .tmall-store-card__logo {
+  max-height: 22px;
+}
+
+/* Compact B2B client wall + Pang Dong Lai shelf triptych */
+.svc-clients {
+  max-width: 720px;
+  margin: 0 0 18px !important;
+}
+
+.svc-clients .client-mark {
+  min-height: 76px;
+  padding: 12px 14px;
+}
+
+.svc-clients .client-mark img {
+  max-height: 28px;
+}
+
+.svc-b2b-triptych {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.36fr) minmax(0, 0.72fr);
+  gap: 10px;
+  max-width: 720px;
+}
+
+.svc-b2b-triptych figure {
+  margin: 0;
+  height: 190px;
+  overflow: hidden;
+  background: var(--pale-2);
+}
+
+.svc-b2b-triptych img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .svc-block__body {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .svc-jump {
+    gap: 8px 14px;
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
+  .svc-block {
+    padding: 36px 0;
+  }
+
+  .svc-block__head {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+
+  .svc-block__meta {
+    grid-column: 1;
+  }
+
+  .svc-block__title {
+    font-size: 22px;
+    font-weight: 500;
+  }
+
+  .svc-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .svc-flagships {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .svc-b2b-triptych {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .svc-b2b-triptych figure {
+    height: 170px;
+  }
+}
