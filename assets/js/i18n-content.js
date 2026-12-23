@@ -11,7 +11,7 @@
 
   function brands() {
     text('.page-hero .eyebrow', '品牌组合');
-    set('#page-title', '重点合作品牌');
+    set('#page-title', '甄选全球品牌<br>共筑温暖餐桌');
     set('.page-hero__count', '精选品牌<br>成都 · 中国');
     text('.page-hero__copy', '甄选欧洲与国际餐桌器物品牌，以各异材质与工艺语境，构筑一致的日常美学。');
     set('.page-hero__actions', '<a class="button button--dark" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a><a class="text-link" href="services.html"><span>探索更多服务</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
@@ -40,7 +40,7 @@
         if (meta) meta.textContent = d[1];
       }
     });
-    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>欧洲器物<br>中国长期伙伴</h2><p>面向品牌授权、高端零售及空间合作，欢迎垂询。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>源自欧洲匠心<br>服务中国餐桌</h2><p>诚邀品牌授权与高端零售，欢迎垂询。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicesOverview() {
@@ -140,10 +140,10 @@
   function about() {
     text('.team-hero .eyebrow','关于我们 / 团队');
     set('.team-hero__count','12 人<br>上海 · 成都');
-    set('#page-title','两种文化<br>一张共享的餐桌');
+    set('#page-title','融汇两种文化<br>共筑一张餐桌');
     var intro = document.querySelectorAll('.team-hero__intro p');
-    if (intro[0]) intro[0].textContent = '成都运营与视觉中心 · 上海商务拓展，专注欧洲餐具品牌中国长期经营。';
-    if (intro[1]) intro[1].textContent = '团队涵盖品牌、零售、内容与视觉，连接欧洲工坊与中国当代餐桌。';
+    if (intro[0]) intro[0].textContent = '常驻成都，专注欧洲餐具品牌在中国市场的长期经营。';
+    if (intro[1]) intro[1].textContent = '连接欧洲工坊与中国餐桌。';
     text('.team-section .eyebrow','团队');
     set('#team-title','品牌背后的人');
     var headP = document.querySelector('.team-section__head > p');
