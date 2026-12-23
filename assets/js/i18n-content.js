@@ -151,7 +151,7 @@
   }
 
   function home() {
-    set('#contact-title', '汇聚世界器物<br>丰盈一方餐桌<br>深耕长期合作<br>相伴同行');
+    set('#contact-title', '深耕长期合作<br>携手相伴同行');
     text('.home-intro__statement', '从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。');
     set('#brands-title', '甄选全球品牌<br>共筑温暖餐桌');
     var brandsIntro = document.querySelector('.brands-head p');
@@ -170,7 +170,7 @@
     var brandDesc = ['Cutipol 于 1920 年成立，起源于葡萄牙幽静的里斯本，是一家专注手工餐具的百年老店。','葡萄牙手工陶瓷，以极简线条，演绎地中海的克制与浪漫。','50 余年意大利手工陶瓷，沉浸式托斯卡纳生活美学。','源自意大利托斯卡纳，以鲜活色彩与手绘工艺，融合传统意式匠心与现代餐桌美学。','始于 1930 年的法国百年密封罐品牌，以匠心封存食物本味与法式生活美学。','土耳其手工搪瓷品牌 KAPKA，用鲜活缤纷的手绘设计，把相聚的喜悦带到餐桌。'];
     document.querySelectorAll('.brand-card__body p').forEach(function (el, i) { if (brandDesc[i]) el.textContent = brandDesc[i]; });
     var aboutPs = document.querySelectorAll('.about-copy > p');
-    if (aboutPs[0]) aboutPs[0].textContent = 'TAIYA home 总部设于成都，专注与欧洲及国际餐具品牌建立长期合作。';
+    if (aboutPs[0]) aboutPs[0].textContent = '专注中国市场，让欧洲及国际餐具品牌走进中国家庭生活。';
     if (aboutPs[1]) aboutPs[1].textContent = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
     set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
