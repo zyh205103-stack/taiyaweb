@@ -2665,6 +2665,16 @@ body.is-member-modal {
   max-width: 780px;
 }
 
+.svc-strip--2-portrait {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 520px;
+}
+
+.svc-strip--2-portrait figure {
+  aspect-ratio: 2 / 3;
+}
+
 .svc-strip figure {
   margin: 0;
   aspect-ratio: 1 / 1;
