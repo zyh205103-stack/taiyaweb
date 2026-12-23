@@ -2693,18 +2693,41 @@ body.is-member-modal {
   display: block;
 }
 
-/* Compact E-Commerce 4 flagship cards */
+/* Compact E-Commerce 4 flagship cards (logo stacked above meta, zero clipping) */
 .svc-flagships {
   max-width: 820px;
 }
 
 .svc-flagships .tmall-store-card__bar {
-  padding: 12px 12px 14px;
-  gap: 8px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 10px 16px;
+  text-align: center;
 }
 
 .svc-flagships .tmall-store-card__logo {
-  max-height: 22px;
+  height: 24px;
+  max-height: 24px;
+  max-width: 112px;
+}
+
+.svc-flagships .tmall-store-card__logo--costa,
+.svc-flagships .tmall-store-card__logo--kapka {
+  height: 30px;
+  max-height: 30px;
+}
+
+.svc-flagships .tmall-store-card__logo--leparfait {
+  height: 26px;
+  max-height: 26px;
+}
+
+.svc-flagships .tmall-store-card__meta {
+  align-items: center;
+  text-align: center;
+  gap: 4px;
 }
 
 /* Compact B2B client wall + Pang Dong Lai shelf triptych */
