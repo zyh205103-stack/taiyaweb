@@ -186,7 +186,7 @@
     document.querySelectorAll('.brand-card__body p').forEach(function (el, i) { if (brandDesc[i]) el.textContent = brandDesc[i]; });
     var aboutPs = document.querySelectorAll('.about-copy > p');
     if (aboutPs[0]) aboutPs[0].textContent = '专注中国市场，让欧洲及国际餐具品牌走进中国家庭生活。';
-    if (aboutPs[1]) aboutPs[1].textContent = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
+    if (aboutPs[1]) aboutPs[1].innerHTML = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，<br>深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
     set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
     var statPs = document.querySelectorAll('.stat p');
