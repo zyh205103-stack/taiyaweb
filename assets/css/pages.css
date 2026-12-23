@@ -2916,3 +2916,13 @@ body.is-member-modal {
   color: var(--navy);
   line-height: 1.15;
 }
+
+/* Step up subpage micro-labels to match homepage legibility */
+.breadcrumb,
+.case-row__meta,
+.team-hero__count,
+.team-card__role,
+.svc-block__num {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}

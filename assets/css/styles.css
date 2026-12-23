@@ -3858,3 +3858,22 @@ button {
     gap: 16px !important;
   }
 }
+
+
+/* Step up all small metadata / field / footer labels by one legible size */
+.contact-details__label,
+.panel-label,
+.micro-label,
+.field > span,
+.stat span {
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+}
+
+.brand-card__meta,
+.brand-card__num,
+.hero-foot span,
+.closing-note {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
