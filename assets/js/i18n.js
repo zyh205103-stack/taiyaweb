@@ -1114,8 +1114,44 @@
   var seg = location.pathname.replace(/\/+$/, '').split('/').pop() || 'index.html';
   var page = seg.indexOf('.') === -1 ? seg + '.html' : seg;
   var saved = localStorage.getItem('taiya-lang');
-  var lang = saved === 'zh' || saved === 'fr' ? saved : 'en';
+  var browserLang = (navigator.language || '').toLowerCase();
+  var lang = (saved === 'zh' || saved === 'fr' || saved === 'en') ? saved : (browserLang.indexOf('zh') === 0 ? 'zh' : (browserLang.indexOf('fr') === 0 ? 'fr' : 'en'));
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
+  Object.assign(ZH, {
+    "Curated European Tableware": "精选欧洲器物",
+    "For the Contemporary Table": "融入当代餐桌",
+    "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "TAIYA home 专注欧洲及国际餐具品牌在中国的独家代理与长期经营。",
+    "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "国际展会 / 品牌展厅 / 主题快闪 / 买手私宴",
+    "RED (Xiaohongshu) / Visual Content / Creator Collaborations / Brand Voice": "小红书运营 / 内容视觉 / 达人共创 / 品牌声量",
+    "Official Flagships / Digital Merchandising / Gifting / Price Governance": "品牌旗舰店 / 线上陈列 / 礼赠企划 / 价格维护",
+    "Department Stores / Concept Boutiques / Luxury Hotels / Fine Dining": "高端百货 / 买手集合店 / 星级酒店 / 精致餐饮",
+    "Commercial Photography / Tablescape Styling / Seasonal Campaigns / Visual Standards": "商业摄影 / 餐桌造型 / 季度大片 / 视觉规范",
+    "Full-scope China brand stewardship for European tableware maisons.": "欧洲餐具品牌中国全案管理。",
+    "Services": "服务范围",
+    "Featured Brands": "重点合作品牌",
+    "Table Aesthetics": "餐桌美学",
+    "In Retail Spaces": "实体空间实践"
+  });
+  Object.assign(FR, {
+    "Curated European Tableware": "Arts de la table européens",
+    "For the Contemporary Table": "Pour la table contemporaine",
+    "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "TAIYA home représente les maisons européennes d’arts de la table en Chine, avec un accompagnement exclusif et durable.",
+    "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "Salons internationaux / Showrooms / Pop-ups / Dîners privés",
+    "RED (Xiaohongshu) / Visual Content / Creator Collaborations / Brand Voice": "Xiaohongshu (RED) / Contenu visuel / Créateurs / Image de marque",
+    "Official Flagships / Digital Merchandising / Gifting / Price Governance": "Boutiques officielles / Merchandising digital / Cadeaux / Maîtrise des prix",
+    "Department Stores / Concept Boutiques / Luxury Hotels / Fine Dining": "Grands magasins / Concept stores / Hôtellerie / Gastronomie",
+    "Commercial Photography / Tablescape Styling / Seasonal Campaigns / Visual Standards": "Photographie commerciale / Art de la table / Campagnes / Direction visuelle",
+    "Full-scope China brand stewardship for European tableware maisons.": "Accompagnement global en Chine pour les maisons européennes d’arts de la table.",
+    "Trade Fairs / Brand Pop-Ups / Buyer Salons": "Salons internationaux / Pop-ups / Salons acheteurs",
+    "RED (Xiaohongshu) / Visual Content / Creator Collaborations": "Xiaohongshu (RED) / Contenu visuel / Créateurs",
+    "Official Flagships / Digital Merchandising / Price Governance": "Boutiques officielles / Merchandising / Maîtrise des prix",
+    "Department Stores / Concept Boutiques / Luxury Hospitality": "Grands magasins / Concept stores / Hôtellerie de luxe",
+    "Commercial Photography / Tablescape Styling / Seasonal Campaigns": "Photographie commerciale / Art de la table / Campagnes",
+    "Services": "Services",
+    "Featured Brands": "Maisons partenaires",
+    "Table Aesthetics": "Arts de la table",
+    "In Retail Spaces": "En espace retail"
+  });
 
   function translateText(root) {
     if (!root) return;

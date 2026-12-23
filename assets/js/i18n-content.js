@@ -1,6 +1,9 @@
 
 (function () {
-  if (localStorage.getItem('taiya-lang') !== 'zh') return;
+  var _s = localStorage.getItem('taiya-lang');
+  var _bl = (navigator.language || '').toLowerCase();
+  var _l = (_s === 'zh' || _s === 'fr' || _s === 'en') ? _s : (_bl.indexOf('zh') === 0 ? 'zh' : 'en');
+  if (_l !== 'zh') return;
   var seg = location.pathname.replace(/\/+$/, '').split('/').pop() || 'index.html';
   var page = seg.indexOf('.') === -1 ? seg + '.html' : seg;
   function set(sel, html) { var el = document.querySelector(sel); if (el) el.innerHTML = html; }
