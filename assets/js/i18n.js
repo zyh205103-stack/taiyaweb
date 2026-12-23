@@ -59,7 +59,7 @@
   "←": "←",
   "→": "→",
   "NEXT": "下一位",
-  "Tell us what you are building": "与泰亚合作，共同构建品牌可能",
+  "Tell us what you are building": "共同构建品牌可能",
   "For events, content, marketplace or retail partnerships, start with a conversation.": "对于活动、内容、市场或零售合作伙伴关系，欢迎与我们开启对话。",
   "EXPLORE": "探索",
   "Our services": "核心服务",

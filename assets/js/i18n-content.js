@@ -69,7 +69,7 @@
     });
     document.querySelectorAll('.tmall-store-card span').forEach(function (el) { el.textContent = '品牌旗舰店'; });
     document.querySelectorAll('.tmall-store-card small').forEach(function (el) { el.innerHTML = '访问店铺 &#8599;'; });
-    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>与泰亚合作<br>共同构建品牌可能</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>共同构建品牌可能</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicePage(cfg) {
