@@ -2831,7 +2831,7 @@ body.is-member-modal {
 .team-card {
   display: flex;
   flex-direction: column;
-  background: var(--white);
+  background: #56B2CB;
   padding-bottom: 32px;
   text-align: center;
 }
@@ -2856,14 +2856,14 @@ body.is-member-modal {
   margin: 24px 22px 6px;
   font-size: 20px;
   font-weight: 500;
-  color: var(--navy);
+  color: #ffffff;
 }
 
 .team-card__role {
   margin: 0 22px;
-  font-size: 11px;
-  font-weight: 400;
-  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
   letter-spacing: 0.06em;
 }
 
@@ -2874,7 +2874,7 @@ body.is-member-modal {
   -webkit-box-orient: initial;
   max-width: 100%;
   margin: 16px 24px 0;
-  color: #555e63;
+  color: rgba(255, 255, 255, 0.94);
   font-size: 12.5px;
   line-height: 1.85;
   text-align: center;
@@ -2921,7 +2921,6 @@ body.is-member-modal {
 .breadcrumb,
 .case-row__meta,
 .team-hero__count,
-.team-card__role,
 .svc-block__num {
   font-size: 12px;
   letter-spacing: 0.08em;
