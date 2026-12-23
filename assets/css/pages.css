@@ -2529,3 +2529,15 @@ body.is-member-modal {
     gap: 12px;
   }
 }
+
+
+/* Unified 8-partner client wall (4x2 on desktop, 2x4 on mobile) */
+.client-wall--merged {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 720px) {
+  .client-wall--merged {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
