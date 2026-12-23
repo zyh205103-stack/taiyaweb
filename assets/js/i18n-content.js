@@ -145,7 +145,7 @@
     if (intro[0]) intro[0].textContent = '常驻成都，专注欧洲餐具品牌在中国市场的长期经营。';
     if (intro[1]) intro[1].textContent = '连接欧洲工坊与中国餐桌。';
     text('.team-section .eyebrow','团队');
-    set('#team-title','品牌背后的人');
+    set('#team-title','读懂品牌，也读懂人');
     var headP = document.querySelector('.team-section__head > p');
     if (headP) headP.style.display = 'none';
   }
