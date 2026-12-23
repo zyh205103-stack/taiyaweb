@@ -154,7 +154,7 @@
 
   function about() {
     text('.team-hero .eyebrow','关于我们 / 团队');
-    set('.team-hero__count','12 人<br>上海 · 成都');
+    set('.team-hero__count','12 人<br>成都');
     set('#page-title','融汇两种文化<br>共筑一张餐桌');
     var intro = document.querySelectorAll('.team-hero__intro p');
     if (intro[0]) intro[0].textContent = '常驻成都，专注欧洲餐具品牌在中国市场的长期经营。';
