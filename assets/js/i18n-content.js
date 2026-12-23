@@ -112,7 +112,7 @@
     var caseEl = document.querySelector('.b2b-case');
     if (caseEl) {
       caseEl.querySelector('.eyebrow').textContent = '零售案例 / 胖东来';
-      caseEl.querySelector('h2').innerHTML = '日常餐桌的<br>零售落地';
+      caseEl.querySelector('h2').innerHTML = '餐桌美学<br>实体空间实践';
       var ps = caseEl.querySelectorAll('.b2b-case__copy p');
       if (ps[0]) ps[0].textContent = 'TAIYA 为胖东来家居空间定制欧洲餐桌器物组合，覆盖选品规划、门店陈列指引与团队培训。';
       if (ps[1]) ps[1].textContent = '葡萄牙炻器、Cutipol 餐具与欧洲器物由此进入更多中国家庭的日常选购场景。';
