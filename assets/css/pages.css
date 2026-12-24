@@ -2774,6 +2774,26 @@ body.is-member-modal {
 
 .svc-clients .client-mark img {
   max-height: 28px;
+  filter: grayscale(100%) contrast(1.04) opacity(0.56);
+  transition: filter 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s ease;
+}
+
+.svc-clients.is-in-focus .client-mark img {
+  filter: grayscale(20%) saturate(0.88) contrast(1.02) opacity(0.94);
+}
+
+.svc-clients .client-mark:nth-child(2) img { transition-delay: 55ms; }
+.svc-clients .client-mark:nth-child(3) img { transition-delay: 110ms; }
+.svc-clients .client-mark:nth-child(4) img { transition-delay: 165ms; }
+.svc-clients .client-mark:nth-child(5) img { transition-delay: 220ms; }
+.svc-clients .client-mark:nth-child(6) img { transition-delay: 275ms; }
+.svc-clients .client-mark:nth-child(7) img { transition-delay: 330ms; }
+.svc-clients .client-mark:nth-child(8) img { transition-delay: 385ms; }
+
+.svc-clients .client-mark:hover img {
+  transition-delay: 0ms;
+  filter: grayscale(0%) saturate(1) contrast(1.02) opacity(1);
+  transform: scale(1.04);
 }
 
 .svc-b2b-triptych {

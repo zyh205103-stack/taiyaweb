@@ -112,4 +112,17 @@
       }, 5000);
     }
   });
+  /* Subtle scroll-center color reveal for partner logo wall */
+  const clientWalls = doc.querySelectorAll(".svc-clients");
+  if (clientWalls.length && "IntersectionObserver" in window) {
+    const logoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-in-focus", entry.isIntersecting);
+        });
+      },
+      { rootMargin: "-22% 0px -22% 0px", threshold: 0.12 }
+    );
+    clientWalls.forEach((wall) => logoObserver.observe(wall));
+  }
 })();
