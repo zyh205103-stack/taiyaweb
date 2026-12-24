@@ -3877,3 +3877,18 @@ button {
   font-size: 11px;
   letter-spacing: 0.08em;
 }
+
+/* Balanced typography for the 2-line Chinese hero manifesto */
+html[lang^="zh"] #hero-title {
+  font-size: clamp(28px, 3.4vw, 48px);
+  line-height: 1.42;
+  letter-spacing: 0.02em;
+  max-width: 960px;
+}
+
+@media (max-width: 720px) {
+  html[lang^="zh"] #hero-title {
+    font-size: clamp(20px, 5.2vw, 26px) !important;
+    line-height: 1.52 !important;
+  }
+}
