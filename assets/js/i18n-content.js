@@ -114,7 +114,7 @@
       copy:'旗舰运营 / 商品陈列 / 品牌维护',
       sections:'<span class="service-detail__badge">Brand Flagships</span><h2>官方旗舰空间</h2><p>统一品牌视觉与价格体系，服务中国品质零售客群。</p>',
       aside:'<p class="micro-label">在营店铺</p><h3>4 家品牌旗舰店</h3><p>点击上方品牌卡片，直抵官方线上空间。</p><a class="text-link" href="index.html#contact">电商垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
-      cross:'<div><p class="eyebrow">下一个服务</p><h2>渠道拓展</h2><p>高端百货 / 买手集合店 / 星级酒店</p></div><a class="text-link" href="service-b2b.html"><span>查看渠道拓展</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
+      cross:'<div><p class="eyebrow">下一个服务</p><h2>渠道拓展</h2><p>高端百货 / 买手零售 / 星级酒店</p></div><a class="text-link" href="service-b2b.html"><span>查看渠道拓展</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
     var storeLabels = document.querySelectorAll('.tmall-store-card span');
     if (storeLabels[0]) storeLabels[0].textContent = '品牌旗舰店';
@@ -126,7 +126,7 @@
   function b2b() {
     servicePage({
       eyebrow:'服务 / 渠道拓展', title:'渠道拓展',
-      copy:'高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
+      copy:'高端百货 / 买手零售 / 星级酒店 / 精致餐饮',
       sections:'<span class="service-detail__badge">零售与酒店伙伴</span><h2>合作客户</h2><p>覆盖高端百货、概念买手零售、企业礼赠与星级酒店。</p><div class="client-wall client-wall--merged"><div class="client-mark client-mark--logo client-mark--jd101"><img src="assets/images/client-jd101.png?v=2" alt="JD101"></div><div class="client-mark client-mark--logo client-mark--thebeast"><img src="assets/images/client-thebeast.png" alt="THE BEAST"></div><div class="client-mark client-mark--logo client-mark--heilind"><img src="assets/images/client-heilind-mark.png" alt="赫联电子 Heilind"></div><div class="client-mark client-mark--logo client-mark--pdl"><img src="assets/images/client-pangdonglai-mark.png" alt="胖东来"></div><div class="client-mark client-mark--logo client-mark--css"><img src="assets/images/client-chowsangsang-mark.png" alt="周生生"></div><div class="client-mark client-mark--logo client-mark--mercedes"><img src="assets/images/client-mercedes-mark.svg" alt="梅赛德斯-奔驰"></div><div class="client-mark client-mark--logo client-mark--ic"><img src="assets/images/client-ihg-mark.png" alt="洲际酒店集团"></div><div class="client-mark client-mark--logo client-mark--waldorf"><img src="assets/images/client-waldorf-mark.svg" alt="华尔道夫"></div></div><h2>渠道支持</h2><p>商品企划 / 门店视觉陈列 / 品牌培训 / 稳健补货</p><h2>覆盖城市</h2><p>上海 · 商务拓展 / 成都 · 运营与视觉 / 北京 · 广州 · 杭州</p>',
       aside:'<span class="service-detail__badge">零售案例 / 在营合作</span><p class="micro-label">代表伙伴</p><h3>胖东来</h3><p>门店空间欧洲餐桌器物合作。</p><a class="text-link" href="index.html#contact">渠道垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
       cross:'<div><p class="eyebrow">下一个服务</p><h2>视觉中心</h2><p>商业摄影 / 餐桌美学 / 节日企划 / 视觉体系</p></div><a class="text-link" href="service-shooting.html"><span>查看视觉中心</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
@@ -182,7 +182,7 @@
       '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙',
       '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
       '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
-      '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
+      '高端百货 / 买手零售 / 星级酒店 / 精致餐饮',
       '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系'
     ];
     document.querySelectorAll('.scope-row__desc').forEach(function (el, i) { if (scopeDesc[i]) el.textContent = scopeDesc[i]; });

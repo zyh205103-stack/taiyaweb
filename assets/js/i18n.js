@@ -1124,7 +1124,7 @@
     "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "行业展会 / 品牌展陈 / 主题活动 / 私享沙龙",
     "RED (Xiaohongshu) / Visual Content / Creator Collaborations / Brand Voice": "媒体运营 / 内容视觉 / 达人共创 / 品牌声量",
     "Official Flagships / Digital Merchandising / Gifting / Price Governance": "旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护",
-    "Department Stores / Concept Boutiques / Luxury Hotels / Fine Dining": "高端百货 / 买手集合店 / 星级酒店 / 精致餐饮",
+    "Department Stores / Concept Boutiques / Luxury Hotels / Fine Dining": "高端百货 / 买手零售 / 星级酒店 / 精致餐饮",
     "Commercial Photography / Tablescape Styling / Seasonal Campaigns / Visual Standards": "商业摄影 / 餐桌美学 / 节日企划 / 视觉体系",
     "Full-scope China brand stewardship for European tableware maisons.": "携手欧洲餐具品牌，认真走好中国的每一步。",
     "Services": "服务范围",
