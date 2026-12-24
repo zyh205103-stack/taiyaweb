@@ -2884,40 +2884,55 @@ body.is-member-modal {
 .team-card {
   display: flex;
   flex-direction: column;
-  background: #56B2CB;
-  padding-bottom: 32px;
+  background: linear-gradient(180deg, #F4F2EC 0%, #F4F2EC 62%, #E6F3F7 84%, #D7EDF3 100%);
+  padding-bottom: 22px;
   text-align: center;
 }
 
 .team-card__photo {
+  position: relative;
   width: 100%;
   max-width: 100%;
-  aspect-ratio: 1.08 / 1;
+  aspect-ratio: 4 / 5;
   border: 0;
   background: #F4F2EC;
+}
+
+.team-card__photo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 44px;
+  background: linear-gradient(180deg, rgba(244, 242, 236, 0) 0%, rgba(230, 243, 247, 0.85) 100%);
+  pointer-events: none;
 }
 
 .team-card__photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 15%;
+  object-fit: contain;
+  object-position: center bottom;
   display: block;
 }
 
 .team-card h3 {
-  margin: 24px 22px 6px;
-  font-size: 20px;
+  margin: 14px 18px 0;
+  font-size: 17px;
   font-weight: 500;
-  color: #ffffff;
+  color: var(--navy);
+  line-height: 1.4;
+}
+
+.team-card__role-inline {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #2f6c7e;
 }
 
 .team-card__role {
-  margin: 0 22px;
-  font-size: 14px;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.88);
-  letter-spacing: 0.06em;
+  display: none;
 }
 
 .team-card__bio {
@@ -2926,10 +2941,10 @@ body.is-member-modal {
   -webkit-line-clamp: unset;
   -webkit-box-orient: initial;
   max-width: 100%;
-  margin: 16px 24px 0;
-  color: rgba(255, 255, 255, 0.94);
+  margin: 10px 20px 0;
+  color: #3e525b;
   font-size: 12.5px;
-  line-height: 1.85;
+  line-height: 1.78;
   text-align: center;
 }
 

@@ -40,7 +40,7 @@
         if (meta) meta.textContent = d[1];
       }
     });
-    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>源自欧洲匠心<br>服务中国餐桌</h2><p>欢迎品牌授权与零售伙伴联系洽谈。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>源自欧洲匠心<br>服务中国餐桌</h2><p>欢迎授权分销商与零售伙伴联系洽谈。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicesOverview() {
@@ -73,7 +73,7 @@
     });
     document.querySelectorAll('.tmall-store-card span').forEach(function (el) { el.textContent = '品牌旗舰店'; });
     document.querySelectorAll('.tmall-store-card small').forEach(function (el) { el.innerHTML = '访问店铺 &#8599;'; });
-    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>陪好品牌走得更远</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>携手同行，共赴长远</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicePage(cfg) {
@@ -161,10 +161,10 @@
     set('.team-hero__count','12 人<br>成都');
     set('#page-title','融汇两种文化<br>共筑一张餐桌');
     var intro = document.querySelectorAll('.team-hero__intro p');
-    if (intro[0]) intro[0].textContent = '我们在成都，和一群喜欢器物、也认真过日子的人一起，把欧洲工坊的作品慢慢带给更多中国家庭。';
+    if (intro[0]) intro[0].textContent = '我们在中国，和一群喜欢器物、也认真过日子的人一起，把欧洲工坊的作品慢慢带给更多家庭。';
     if (intro[1]) intro[1].textContent = '一头连着欧洲工坊，一头连着家里的餐桌。';
     text('.team-section .eyebrow','团队');
-    set('#team-title','读懂品牌，也读懂人');
+    set('#team-title','认真做事，也认真生活');
     var headP = document.querySelector('.team-section__head > p');
     if (headP) headP.style.display = 'none';
   }

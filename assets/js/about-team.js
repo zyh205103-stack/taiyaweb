@@ -19,7 +19,7 @@
     "img": "team-yanghong.webp",
     "role": "Tmall Store Manager",
     "joined": "",
-    "bio_zh": "12年电商实战经验，熟悉天猫、小红书、京东各平台入驻流程，独立完成多家天猫旗舰店资质申请落地；专注店铺0到1搭建与长周期孵化，熟悉电商各岗位分工，可独立搭建电商团队、梳理运营流程。",
+    "bio_zh": "12年电商实战经验，熟悉主流电商平台入驻流程，独立完成多家品牌旗舰店资质申请落地；专注店铺0到1搭建与长周期孵化，熟悉电商各岗位分工，可独立搭建电商团队、梳理运营流程。",
     "bio_en": "With 12 years of practical e-commerce experience, I am familiar with the onboarding processes for platforms such as Tmall, Xiaohongshu, and JD.com. I have independently completed the qualification applications for multiple Tmall flagship stores. My focus is on building stores from scratch and supporting them through ongoing growth. I am familiar with the division of responsibilities across various e-commerce roles and can independently build e-commerce teams and streamline operational processes.",
     "teaser_zh": "12年电商实战经验，专注天猫店铺从0到1搭建与长周期孵化。",
     "teaser_en": "With 12 years of hands-on e-commerce experience, I specialize in building Tmall stores from scratch and supporting them through ongoing store incubation.",
@@ -136,7 +136,7 @@
     "img": "team-renshuangyi.webp",
     "role": "New Media Operations",
     "joined": "",
-    "bio_zh": "毕业于韩国东国大学工商管理专业，负责新媒体运营。喜欢在小红书慢慢讲清楚一件好物为什么好，用内容、图片和直播连接海外品牌与中国消费者的日常。",
+    "bio_zh": "毕业于韩国东国大学工商管理专业，负责新媒体运营。喜欢在新媒体平台慢慢讲清楚一件好物为什么好，用内容、图片和直播连接海外品牌与中国消费者的日常。",
     "bio_en": "Graduated from Dongguk University in South Korea with a degree in Business Administration, responsible for new media operations. I enjoy taking the time to explain why a great product is great on Xiaohongshu, using content, images, and live streams to connect overseas brands with the daily lives of Chinese consumers.",
     "teaser_zh": "新媒体运营，用内容、图片与直播连接品牌与消费者。",
     "teaser_en": "New media operations connect brands with consumers through content, images, and live streams.",
@@ -166,17 +166,23 @@
     return navLang.indexOf('zh') === 0 ? 'zh' : 'en';
   }
 
+  var roleZh = {"Founder": "创始人","Tmall Store Manager": "电商运营店长","Photographer": "摄影师","Content & Visual Planning": "内容视觉策划","IT Sales": "IT业务销售","Finance": "财务","E-Commerce Warehousing": "电商仓储","IT Sourcing & Home Channel Sales": "IT采购和家居渠道销售","New Media Operations": "新媒体运营","E-Commerce Design": "电商设计","To be confirmed": "待确认"};
+  var roleFr = {"Founder": "Fondatrice","Tmall Store Manager": "Responsable e-commerce","Photographer": "Photographe","Content & Visual Planning": "Contenu & direction visuelle","IT Sales": "Ventes IT","Finance": "Finance","E-Commerce Warehousing": "Logistique e-commerce","IT Sourcing & Home Channel Sales": "Achats IT & ventes canal maison","New Media Operations": "Opérations médias sociaux","E-Commerce Design": "Design e-commerce","To be confirmed": "À confirmer"};
+
   function applyLanguageText() {
     var lang = language();
-    document.querySelectorAll('.team-card h3[data-name-en]').forEach(function (h3) {
-      var en = h3.getAttribute('data-name-en');
-      h3.textContent = en;
-    });
     document.querySelectorAll('.team-card').forEach(function (card, i) {
-      var p = card.querySelector('.team-card__bio');
       var m = members[i];
-      if (!p || !m) return;
-      p.textContent = lang === 'zh' ? m.bio_zh : (lang === 'fr' ? m.bio_fr : m.bio_en);
+      if (!m) return;
+      var h3 = card.querySelector('h3');
+      var roleEl = card.querySelector('.team-card__role');
+      var p = card.querySelector('.team-card__bio');
+      var roleText = lang === 'zh' ? (roleZh[m.role] || m.role) : (lang === 'fr' ? (roleFr[m.role] || m.role) : (m.role === 'Tmall Store Manager' ? 'E-Commerce Store Manager' : m.role));
+      if (h3) {
+        h3.innerHTML = m.en + ' <span class="team-card__role-inline">- ' + roleText + '</span>';
+      }
+      if (roleEl) roleEl.style.display = 'none';
+      if (p) p.textContent = lang === 'zh' ? m.bio_zh : (lang === 'fr' ? m.bio_fr : m.bio_en);
     });
   }
 
