@@ -2726,7 +2726,9 @@ body.is-member-modal {
 
 .svc-flagships .tmall-store-card__bar {
   display: grid;
+  grid-template-columns: 1fr;
   grid-template-rows: 46px auto;
+  justify-content: center;
   justify-items: center;
   align-items: center;
   gap: 10px;
