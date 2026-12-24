@@ -176,8 +176,13 @@
     var brandsIntro = document.querySelector('.brands-head p');
     if (brandsIntro) brandsIntro.textContent = '精选来自欧洲的餐具品牌，让好器物融入一日三餐。';
     var heroFoot = document.querySelectorAll('.hero-foot span');
-    if (heroFoot[0]) heroFoot[0].textContent = 'TAIYA HOME / 品牌组合 2026';
-    if (heroFoot[1]) heroFoot[1].textContent = '成都 · 中国';
+    if (heroFoot[0]) heroFoot[0].textContent = '';
+    if (heroFoot[1]) heroFoot[1].textContent = '中国成都 · 法国兰斯';
+    var statSpans = document.querySelectorAll('.stat span');
+    if (statSpans[0]) statSpans[0].textContent = '进口品牌';
+    if (statSpans[1]) statSpans[1].textContent = '核心服务';
+    if (statSpans[2]) statSpans[2].textContent = '核心团队';
+    if (statSpans[3]) statSpans[3].textContent = '品牌旗舰';
     var scopeDesc = [
       '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙',
       '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
@@ -189,10 +194,10 @@
     var brandDesc = ['Cutipol 于 1920 年成立，起源于葡萄牙幽静的里斯本，是一家专注手工餐具的百年老店。','葡萄牙手工陶瓷，以极简线条，演绎地中海的克制与浪漫。','50 余年意大利手工陶瓷，沉浸式托斯卡纳生活美学。','源自意大利托斯卡纳，以鲜活色彩与手绘工艺，融合传统意式匠心与现代餐桌美学。','始于 1930 年的法国百年密封罐品牌，以匠心封存食物本味与法式生活美学。','土耳其手工搪瓷品牌 KAPKA，用鲜活缤纷的手绘设计，把相聚的喜悦带到餐桌。'];
     document.querySelectorAll('.brand-card__body p').forEach(function (el, i) { if (brandDesc[i]) el.textContent = brandDesc[i]; });
     var aboutPs = document.querySelectorAll('.about-copy > p');
-    if (aboutPs[0]) aboutPs[0].textContent = '常驻成都，十五年来只认真做一件事：把欧洲的好餐具，带进中国家庭的日常。';
+    if (aboutPs[0]) aboutPs[0].textContent = '往来中国成都与法国兰斯，十五年来只认真做一件事：把欧洲的好餐具，带进中国家庭的日常。';
     if (aboutPs[1]) aboutPs[1].innerHTML = '我们用心做好选品、供应链与日常运营，读懂每一个品牌的工艺与脾性，<br>陪好器物在中国慢慢扎根。';
     set('#about-title','从欧洲连接<br>在中国生根');
-    text('.closing-note','成都 · 中国');
+    text('.closing-note','中国成都 · 法国兰斯');
     var statPs = document.querySelectorAll('.stat p');
     if (statPs[3]) statPs[3].innerHTML = 'CUTIPOL、COSTA NOVA、<br>LE PARFAIT 与 KAPKA，品牌旗舰店在营。';
   }
