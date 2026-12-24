@@ -133,7 +133,7 @@
   "TABLEWARE & LIFESTYLE": "餐具与生活方式伙伴",
   "For wholesale, representation or a specific project, tell us what you are building.": "对于批发、代理或特定项目，请与泰亚合作，共同构建品牌可能。",
   "Introducing European table aesthetics": "把欧洲餐桌艺术",
-  "reshaping the Chinese table ritual": "带进一日三餐",
+  "reshaping the Chinese table ritual": "认真带给中国客户",
   "TAIYA home / Portfolio 2026": "TAIYA 主页 / 作品集 2026",
   "to the final table": "到最后的餐桌",
   "From first encounter": "从初次相遇",
@@ -1119,7 +1119,7 @@
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
   Object.assign(ZH, {
     "Curated European Tableware": "把欧洲餐桌艺术",
-    "For the Contemporary Table": "带进一日三餐",
+    "For the Contemporary Table": "认真带给中国客户",
     "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。",
     "Trade Fairs / Brand Showrooms / Pop-Ups / Buyer Salons": "行业展会 / 品牌展陈 / 主题活动 / 私享沙龙",
     "RED (Xiaohongshu) / Visual Content / Creator Collaborations / Brand Voice": "媒体运营 / 内容视觉 / 达人共创 / 品牌声量",
