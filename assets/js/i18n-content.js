@@ -51,10 +51,10 @@
       if (jumpLabels[i]) a.innerHTML = '<span>0' + (i + 1) + '</span> ' + jumpLabels[i];
     });
     var blocks = [
-      ['#events', '活动展会', '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙', '历年亮相：进博会 · 法国 Art de Vivre · 设计中国 · 时尚家居展 · Hotelex · 广州礼品展'],
-      ['#social', '社交媒体', '媒体运营 / 内容视觉 / 达人共创 / 品牌声量', '小红书为核心，联动微博与抖音，呈现 Cutipol、Costa Nova 与 KAPKA 的日常餐桌表达。'],
-      ['#ecommerce', '电子商务', '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护', '统一品牌视觉与价格体系，运营 4 家官方品牌旗舰店。'],
-      ['#b2b', '渠道拓展', '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮', '覆盖高端百货、买手集合店、企业礼赠与星级酒店；含胖东来门店空间欧洲餐桌器物合作。'],
+      ['#events', '活动展会', '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙', '把欧洲工坊的器物与氛围带到线下现场——历年亮相进博会、法国 Art de Vivre、设计中国、时尚家居展、Hotelex 与广州礼品展。'],
+      ['#social', '社交媒体', '媒体运营 / 内容视觉 / 达人共创 / 品牌声量', '以小红书为核心，联动微博与抖音，用真实的一日三餐记录 Cutipol、Costa Nova 与 KAPKA，让好器物被看见、被喜欢。'],
+      ['#ecommerce', '电子商务', '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护', '守护品牌原有的视觉质感与稳定价格体系，用心运营 Cutipol、Costa Nova、Le Parfait 与 KAPKA 四家官方品牌旗舰店。'],
+      ['#b2b', '渠道拓展', '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮', '携手百货、买手店、企业礼赠与星级酒店伙伴，并深入胖东来等线下零售空间，让欧洲餐桌器物自然走进日常选购。'],
       ['#shooting', '视觉中心', '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系', '自建视觉拍摄团队，专注器物摄影、餐桌美学与细腻的画面表达。']
     ];
     blocks.forEach(function (b) {
@@ -69,7 +69,7 @@
     });
     document.querySelectorAll('.tmall-store-card span').forEach(function (el) { el.textContent = '品牌旗舰店'; });
     document.querySelectorAll('.tmall-store-card small').forEach(function (el) { el.innerHTML = '访问店铺 &#8599;'; });
-    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>共同构建品牌可能</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">与泰亚合作</p><h2>陪好品牌走得更远</h2><p>欢迎与我们开启对话。</p></div><a class="text-link" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicePage(cfg) {
