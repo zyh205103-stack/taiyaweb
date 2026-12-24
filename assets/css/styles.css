@@ -3870,6 +3870,13 @@ button {
   letter-spacing: 0.08em;
 }
 
+.contact-details__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #36454c;
+  letter-spacing: 0.06em;
+}
+
 .brand-card__meta,
 .brand-card__num,
 .hero-foot span,
