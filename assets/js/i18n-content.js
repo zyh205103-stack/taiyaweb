@@ -11,13 +11,13 @@
 
   function brands() {
     text('.page-hero .eyebrow', '品牌组合');
-    set('#page-title', '甄选全球品牌<br>共筑温暖餐桌');
+    set('#page-title', '精选欧洲好物<br>陪伴温暖餐桌');
     set('.page-hero__count', '精选品牌<br>成都 · 中国');
-    text('.page-hero__copy', '甄选欧洲与国际餐桌器物品牌，以各异材质与工艺语境，构筑一致的日常美学。');
+    text('.page-hero__copy', '精选来自欧洲等地的餐桌器物，材质与工艺各异，却都为好好吃饭而生。');
     set('.page-hero__actions', '<a class="button button--dark" href="index.html#contact"><span>开始沟通</span><svg class="icon"><use href="#icon-arrow"></use></svg></a><a class="text-link" href="services.html"><span>探索更多服务</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
 
     var data = {
-      'brand-cutipol': ['01','葡萄牙 · 西餐餐具','Cutipol','1920 年始创于葡萄牙里斯本，百年手工西餐餐具世家。以极简克制的线条与匠人精修手感，赋予日常与宴席长久的餐桌礼序。',['百年工艺','手工精修','极简线条'],'品牌垂询'],
+      'brand-cutipol': ['01','葡萄牙 · 西餐餐具','Cutipol','1920 年始创于葡萄牙里斯本，百年手工西餐餐具世家。以极简克制的线条与匠人精修手感，陪伴日常三餐与相聚时刻，久用如初。',['百年工艺','手工精修','极简线条'],'品牌垂询'],
       'brand-costa': ['02','葡萄牙 · 炻器陶瓷','Costa Nova','源自葡萄牙大西洋海岸，以本土天然陶土与可持续釉料高温烧制。每一件器物皆自带窑变肌理，质地温润致密，将海岸松弛感延展至现代餐桌。',['葡萄牙原产','可持续炻器','海岸窑变肌理'],'品牌垂询'],
       'brand-lagabbianella': ['03','意大利 · 手绘陶瓷','La Gabbianella','1967 年诞生于意大利托斯卡纳卢卡，承袭世代手绘陶瓷工艺并践行环保再生理念，将意式田园诗意与温润釉彩融入当代生活。',['托斯卡纳工艺','匠人手绘','可持续理念'],'品牌垂询'],
       'brand-arcucci': ['04','意大利 · 手绘陶瓷','Arcucci','1981 年始于意大利托斯卡纳，融汇传统手绘彩陶与现代器型设计，以明媚克制的地中海色泽适配私宅与精致餐饮空间。',['托斯卡纳出品','手绘釉彩','地中海色泽'],'品牌垂询'],
@@ -40,7 +40,7 @@
         if (meta) meta.textContent = d[1];
       }
     });
-    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>源自欧洲匠心<br>服务中国餐桌</h2><p>诚邀品牌授权与高端零售，欢迎垂询。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+    set('.page-cross__inner', '<div><p class="eyebrow">致意合作</p><h2>源自欧洲匠心<br>服务中国餐桌</h2><p>欢迎品牌授权与零售伙伴联系洽谈。</p></div><a class="text-link" href="index.html#contact"><span>联系我们</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
   }
 
   function servicesOverview() {
@@ -168,7 +168,7 @@
   function home() {
     set('#contact-title', '深耕长期合作<br>携手相伴同行');
     text('.home-intro__statement', '从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。');
-    set('#brands-title', '甄选全球品牌<br>共筑温暖餐桌');
+    set('#brands-title', '精选欧洲好物<br>陪伴温暖餐桌');
     var brandsIntro = document.querySelector('.brands-head p');
     if (brandsIntro) brandsIntro.textContent = '精选来自欧洲的餐具品牌，让好器物融入一日三餐。';
     var heroFoot = document.querySelectorAll('.hero-foot span');
