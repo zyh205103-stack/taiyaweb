@@ -51,7 +51,7 @@
       if (jumpLabels[i]) a.innerHTML = '<span>0' + (i + 1) + '</span> ' + jumpLabels[i];
     });
     var blocks = [
-      ['#events', '活动展会', '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙', '历年亮相：进博会 · 法国 Art de Vivre · 设计中国 · 时尚家居展 · Hotelex · 广州礼品展'],
+      ['#events', '活动展会', '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙', '历年亮相：进博会 · 法国 Art de Vivre · 设计中国 · 时尚家居展 · Hotelex · 广州礼品展'],
       ['#social', '社交媒体', '媒体运营 / 内容视觉 / 达人共创 / 品牌声量', '小红书为核心，联动微博与抖音，呈现 Cutipol、Costa Nova 与 KAPKA 的日常餐桌表达。'],
       ['#ecommerce', '电子商务', '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护', '统一品牌视觉与价格体系，运营 4 家官方品牌旗舰店。'],
       ['#b2b', '渠道拓展', '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮', '覆盖高端百货、买手集合店、企业礼赠与星级酒店；含胖东来门店空间欧洲餐桌器物合作。'],
@@ -86,9 +86,9 @@
   function events() {
     servicePage({
       eyebrow:'服务 / 活动展会', title:'活动展会',
-      copy:'国际展会 / 主题活动 / 私享沙龙',
+      copy:'行业展会 / 主题活动 / 私享沙龙',
       sections:'<span class="service-detail__badge">Events &amp; Exhibition</span><h2>品牌展陈与体验</h2><p>策划品牌专属线下展、国际设计展会与餐桌体验活动，完整保留欧洲品牌原生基因，在中国核心商业与艺术空间中建立清晰的线下认知。</p><h2>历年亮相展会</h2><ul><li>进博会 · 上海</li><li>法国领事馆和商务投资署 Art de Vivre · 上海</li><li>设计中国 · 北京</li><li>时尚家居展 · 上海</li><li>Hotelex · 上海</li><li>礼品展 · 广州</li></ul>',
-      aside:'<p class="micro-label">概要</p><h3>线下展陈执行</h3><p>国际展会 · 限时空间 · 品牌私宴</p><p class="micro-label" style="margin-top:20px">主要城市</p><p>上海 · 北京 · 广州</p><a class="text-link" href="index.html#contact">活动垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
+      aside:'<p class="micro-label">概要</p><h3>线下展陈执行</h3><p>行业展会 · 限时空间 · 品牌私宴</p><p class="micro-label" style="margin-top:20px">主要城市</p><p>上海 · 北京 · 广州</p><a class="text-link" href="index.html#contact">活动垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
       cross:'<div><p class="eyebrow">下一个服务</p><h2>社交媒体</h2><p>媒体运营 / 内容视觉 / 品牌声量</p></div><a class="text-link" href="service-social.html"><span>查看社交媒体</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
   }
@@ -148,7 +148,7 @@
       copy:'商业摄影 / 餐桌美学 / 节日企划',
       sections:'<span class="service-detail__badge">Visual Studio</span><h2>内部视觉制片</h2><p>产品静物 / 材质细节 / 节日企划 / 全渠道统一交付。</p>',
       aside:'<span class="service-detail__badge">内部自持</span><p class="micro-label">概要</p><h3>独立视觉制片</h3><p>专属服务 TAIYA 合作品牌。</p><div class="platform-row"><span class="platform-chip">商业摄影</span><span class="platform-chip">视觉指导</span><span class="platform-chip">标准交付</span></div><a class="text-link" href="index.html#contact">制片垂询 <svg class="icon"><use href="#icon-arrow"></use></svg></a>',
-      cross:'<div><p class="eyebrow">下一个服务</p><h2>活动展会</h2><p>国际展会 / 主题活动 / 私享沙龙</p></div><a class="text-link" href="service-events.html"><span>查看活动展会</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
+      cross:'<div><p class="eyebrow">下一个服务</p><h2>活动展会</h2><p>行业展会 / 主题活动 / 私享沙龙</p></div><a class="text-link" href="service-events.html"><span>查看活动展会</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>'
     });
   }
 
@@ -175,7 +175,7 @@
     if (heroFoot[0]) heroFoot[0].textContent = 'TAIYA HOME / 品牌组合 2026';
     if (heroFoot[1]) heroFoot[1].textContent = '成都 · 中国';
     var scopeDesc = [
-      '国际展会 / 品牌展陈 / 主题活动 / 私享沙龙',
+      '行业展会 / 品牌展陈 / 主题活动 / 私享沙龙',
       '媒体运营 / 内容视觉 / 达人共创 / 品牌声量',
       '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护',
       '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮',
