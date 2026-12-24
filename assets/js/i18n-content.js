@@ -161,8 +161,8 @@
     set('.team-hero__count','12 人<br>成都');
     set('#page-title','融汇两种文化<br>共筑一张餐桌');
     var intro = document.querySelectorAll('.team-hero__intro p');
-    if (intro[0]) intro[0].textContent = '常驻成都，十五年来只认真做一件事——把欧洲的餐桌艺术，用心带给中国客户。';
-    if (intro[1]) intro[1].textContent = '一头连着欧洲百年工坊，一头连着中国家庭的一日三餐。';
+    if (intro[0]) intro[0].textContent = '我们在成都，和一群喜欢器物、也认真过日子的人一起，把欧洲工坊的作品慢慢带给更多中国家庭。';
+    if (intro[1]) intro[1].textContent = '一头连着欧洲工坊，一头连着家里的餐桌。';
     text('.team-section .eyebrow','团队');
     set('#team-title','读懂品牌，也读懂人');
     var headP = document.querySelector('.team-section__head > p');
@@ -171,7 +171,7 @@
 
   function home() {
     set('#contact-title', '深耕长期合作<br>携手相伴同行');
-    text('.home-intro__statement', '十五年来，只做一件事：让欧洲的好器物，安静走进中国的日常餐桌。');
+    text('.home-intro__statement', '好的器物不喧哗，只是安静陪着每一餐热饭，和桌边相聚的人。');
     set('#brands-title', '精选欧洲好物<br>陪伴温暖餐桌');
     var brandsIntro = document.querySelector('.brands-head p');
     if (brandsIntro) brandsIntro.textContent = '精选来自欧洲的餐具品牌，让好器物融入一日三餐。';
@@ -189,7 +189,7 @@
     var brandDesc = ['Cutipol 于 1920 年成立，起源于葡萄牙幽静的里斯本，是一家专注手工餐具的百年老店。','葡萄牙手工陶瓷，以极简线条，演绎地中海的克制与浪漫。','50 余年意大利手工陶瓷，沉浸式托斯卡纳生活美学。','源自意大利托斯卡纳，以鲜活色彩与手绘工艺，融合传统意式匠心与现代餐桌美学。','始于 1930 年的法国百年密封罐品牌，以匠心封存食物本味与法式生活美学。','土耳其手工搪瓷品牌 KAPKA，用鲜活缤纷的手绘设计，把相聚的喜悦带到餐桌。'];
     document.querySelectorAll('.brand-card__body p').forEach(function (el, i) { if (brandDesc[i]) el.textContent = brandDesc[i]; });
     var aboutPs = document.querySelectorAll('.about-copy > p');
-    if (aboutPs[0]) aboutPs[0].textContent = '扎根成都十五年，认真把欧洲的餐具品牌带进中国家庭的日常。';
+    if (aboutPs[0]) aboutPs[0].textContent = '常驻成都，十五年来只认真做一件事：把欧洲的好餐具，带进中国家庭的日常。';
     if (aboutPs[1]) aboutPs[1].innerHTML = '我们用心做好选品、供应链与日常运营，读懂每一个品牌的工艺与脾性，<br>陪好器物在中国慢慢扎根。';
     set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
