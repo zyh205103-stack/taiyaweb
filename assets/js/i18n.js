@@ -415,7 +415,7 @@
   "Events, content, e-commerce, retail and studio.": "展会、内容、电商、零售与视觉中心。",
   "CUTIPOL, COSTA NOVA, LE PARFAIT and KAPKA brand flagship stores.": "CUTIPOL、COSTA NOVA、LE PARFAIT 与 KAPKA，品牌旗舰店在营。",
   "Chengdu, connecting Europe and China.": "中国成都，法国兰斯，连接欧洲与中国。",
-  "Eight makers from Portugal, Italy, France and Turkey.": "来自葡萄牙、意大利、法国与土耳其的八个品牌。",
+  "Sixteen imported brands from Portugal, Italy, France, Germany, Czech Republic, Turkey and Japan.": "来自葡萄牙、意大利、法国、德国、捷克、土耳其与日本的 16 个进口品牌。",
   "KAPKA": "KAPKA",
   "RED": "RED",
   "TAIYA home is a Chengdu-based brand partner for a curated group of European and international tableware makers. We build the route from first introduction to the shelf, the restaurant and the home.": "TAIYA home 是一家总部位于成都的品牌合作伙伴，服务于精选的欧洲与国际餐具制造商。我们从第一次接触开始，把品牌带到货架、餐厅与家庭。",
