@@ -45,7 +45,7 @@
 
   function servicesOverview() {
     set('#page-title', '服务范围');
-    text('.page-hero__copy', '欧洲餐具品牌中国全案管理。');
+    text('.page-hero__copy', '携手欧洲餐具品牌，认真走好中国的每一步。');
     var jumpLabels = ['活动展会', '社交媒体', '电子商务', '渠道拓展', '视觉中心'];
     document.querySelectorAll('.svc-jump a').forEach(function (a, i) {
       if (jumpLabels[i]) a.innerHTML = '<span>0' + (i + 1) + '</span> ' + jumpLabels[i];
@@ -55,7 +55,7 @@
       ['#social', '社交媒体', '媒体运营 / 内容视觉 / 达人共创 / 品牌声量', '小红书为核心，联动微博与抖音，呈现 Cutipol、Costa Nova 与 KAPKA 的日常餐桌表达。'],
       ['#ecommerce', '电子商务', '旗舰运营 / 商品陈列 / 礼赠企划 / 品牌维护', '统一品牌视觉与价格体系，运营 4 家官方品牌旗舰店。'],
       ['#b2b', '渠道拓展', '高端百货 / 买手集合店 / 星级酒店 / 精致餐饮', '覆盖高端百货、买手集合店、企业礼赠与星级酒店；含胖东来门店空间欧洲餐桌器物合作。'],
-      ['#shooting', '视觉中心', '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系', '内部独立视觉制片团队，专注商业摄影、餐桌美学与全渠道视觉交付。']
+      ['#shooting', '视觉中心', '商业摄影 / 餐桌美学 / 节日企划 / 视觉体系', '自建视觉拍摄团队，专注器物摄影、餐桌美学与细腻的画面表达。']
     ];
     blocks.forEach(function (b) {
       var sec = document.querySelector(b[0]);
@@ -170,7 +170,7 @@
     text('.home-intro__statement', '从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。');
     set('#brands-title', '甄选全球品牌<br>共筑温暖餐桌');
     var brandsIntro = document.querySelector('.brands-head p');
-    if (brandsIntro) brandsIntro.textContent = '精选欧洲及国际餐具品牌，让经典器物走进当代日常餐桌。';
+    if (brandsIntro) brandsIntro.textContent = '精选来自欧洲的餐具品牌，让好器物融入一日三餐。';
     var heroFoot = document.querySelectorAll('.hero-foot span');
     if (heroFoot[0]) heroFoot[0].textContent = 'TAIYA HOME / 品牌组合 2026';
     if (heroFoot[1]) heroFoot[1].textContent = '成都 · 中国';
@@ -186,7 +186,7 @@
     document.querySelectorAll('.brand-card__body p').forEach(function (el, i) { if (brandDesc[i]) el.textContent = brandDesc[i]; });
     var aboutPs = document.querySelectorAll('.about-copy > p');
     if (aboutPs[0]) aboutPs[0].textContent = '专注中国市场，让欧洲及国际餐具品牌走进中国家庭生活。';
-    if (aboutPs[1]) aboutPs[1].innerHTML = '我们融合选品、供应链与品牌叙事，用心读懂每一个品牌的核心工艺，<br>深度理解品牌本源，为品牌在中国搭建合适的生长土壤。';
+    if (aboutPs[1]) aboutPs[1].innerHTML = '我们用心做好选品、供应链与日常运营，读懂每一个品牌的工艺与脾性，<br>陪好器物在中国慢慢扎根。';
     set('#about-title','从欧洲连接<br>在中国生根');
     text('.closing-note','成都 · 中国');
     var statPs = document.querySelectorAll('.stat p');
