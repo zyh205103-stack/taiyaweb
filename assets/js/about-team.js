@@ -168,18 +168,9 @@
 
   function applyLanguageText() {
     var lang = language();
-    document.querySelectorAll('.team-card h3[data-name-zh]').forEach(function (h3) {
-      var zh = h3.getAttribute('data-name-zh');
+    document.querySelectorAll('.team-card h3[data-name-en]').forEach(function (h3) {
       var en = h3.getAttribute('data-name-en');
-      var primary = lang === 'zh' ? zh : en;
-      var secondary = lang === 'zh' ? '' : (lang === 'fr' ? '' : zh);
-      h3.textContent = primary;
-      if (secondary) {
-        var span = document.createElement('span');
-        span.className = 'team-card__zh';
-        span.textContent = secondary;
-        h3.appendChild(span);
-      }
+      h3.textContent = en;
     });
     document.querySelectorAll('.team-card').forEach(function (card, i) {
       var p = card.querySelector('.team-card__bio');

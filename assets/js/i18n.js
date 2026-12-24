@@ -199,7 +199,7 @@
   "Retailer / distributor": "零售商 / 经销商",
   "Brand owner / China representation": "品牌方 / 寻求中国区授权",
   "BRAND FLAGSHIP STORE": "品牌旗舰店",
-  "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "无论是品牌合作、零售选品，还是酒店与餐饮空间，都欢迎随时致电或留言聊聊。",
+  "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "无论是品牌合作、零售选品、酒店餐饮、新闻媒体，还是志同道合的同行伙伴，都欢迎随时致电或留言聊聊。",
   "Brand owner / maker": "品牌方 / 制造商",
   "MESSAGE": "留言",
   "Designer / architect": "设计师 / 建筑师",
@@ -1185,10 +1185,10 @@
       return;
     }
     if (lang !== 'zh') return;
-    document.querySelectorAll('.wall-card__name[data-name-zh]').forEach(function (el) {
-      var zh = el.getAttribute('data-name-zh');
+    document.querySelectorAll('.wall-card__name[data-name-en]').forEach(function (el) {
+      var en = el.getAttribute('data-name-en');
       var founder = el.querySelector('span');
-      el.textContent = zh;
+      el.textContent = en;
       if (founder) {
         var s = document.createElement('span');
         s.textContent = '创始人';
