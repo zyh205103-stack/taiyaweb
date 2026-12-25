@@ -2697,6 +2697,12 @@ body.is-member-modal {
   max-width: 560px;
 }
 
+.svc-strip--3-events {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 780px;
+}
+
 .svc-strip figure {
   margin: 0;
   aspect-ratio: 1 / 1;
@@ -2710,6 +2716,20 @@ body.is-member-modal {
 
 .svc-strip--2-portrait figure {
   aspect-ratio: 7 / 10;
+}
+
+.svc-strip--3-events figure {
+  aspect-ratio: 4 / 5;
+}
+
+.svc-strip--3-events img {
+  object-position: center 46%;
+  filter: sepia(0.16) contrast(0.95) saturate(0.86) brightness(0.98);
+  transition: filter 0.35s ease;
+}
+
+.svc-strip--3-events figure:hover img {
+  filter: sepia(0.1) contrast(0.97) saturate(0.92) brightness(1);
 }
 
 .svc-strip img {
