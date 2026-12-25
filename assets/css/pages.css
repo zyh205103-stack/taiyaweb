@@ -2728,6 +2728,10 @@ body.is-member-modal {
   transition: filter 0.35s ease;
 }
 
+.svc-strip--3-events figure:nth-child(3) img {
+  object-position: center bottom;
+}
+
 .svc-strip--3-events figure:first-child {
   position: relative;
 }
