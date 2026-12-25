@@ -3076,29 +3076,30 @@ button {
 
 /* Bridge between the hero and the services scope */
 .home-intro {
-  padding: 120px 0 112px;
+  padding: 48px 0 56px;
   background: var(--white);
 }
 
 .home-intro__statement {
   max-width: 1000px;
   margin: 0 auto;
-  color: #33484d;
-  font-size: clamp(23px, 2.15vw, 31px);
-  font-weight: 300;
+  color: var(--navy);
+  font-family: var(--font);
+  font-size: clamp(22px, 2.05vw, 28px);
+  font-weight: 400;
   line-height: 1.55;
-  letter-spacing: 0.004em;
+  letter-spacing: 0.01em;
   text-align: center;
   text-wrap: balance;
 }
 
 @media (max-width: 720px) {
   .home-intro {
-    padding: 66px 0 62px;
+    padding: 36px 0 42px;
   }
 
   .home-intro__statement {
-    font-size: 20px;
+    font-size: 19px;
     line-height: 1.65;
   }
 }
