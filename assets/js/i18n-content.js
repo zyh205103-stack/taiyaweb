@@ -3,7 +3,7 @@
   var _s = localStorage.getItem('taiya-lang');
   var _bl = (navigator.language || '').toLowerCase();
   var _l = (_s === 'zh' || _s === 'fr' || _s === 'en') ? _s : (_bl.indexOf('zh') === 0 ? 'zh' : 'en');
-  if (_l !== 'zh') return;
+  if (_l !== 'zh' && _l !== 'fr') return;
   var seg = location.pathname.replace(/\/+$/, '').split('/').pop() || 'index.html';
   var page = seg.indexOf('.') === -1 ? seg + '.html' : seg;
   function set(sel, html) { var el = document.querySelector(sel); if (el) el.innerHTML = html; }
@@ -202,9 +202,41 @@
     if (statPs[3]) statPs[3].innerHTML = 'CUTIPOL、COSTA NOVA、<br>LE PARFAIT 与 KAPKA，品牌旗舰店在营。';
   }
 
+  function servicesOverviewFr() {
+    set('#page-title', 'Nos Services');
+    text('.page-hero__copy', 'Accompagner les maisons européennes d’arts de la table en Chine, avec soin et durée.');
+    var jumpLabels = ['Salons & Événements', 'Réseaux Sociaux', 'E-Commerce', 'Distribution B2B', 'Studio Visuel'];
+    document.querySelectorAll('.svc-jump a').forEach(function (a, i) {
+      if (jumpLabels[i]) a.innerHTML = '<span>0' + (i + 1) + '</span> ' + jumpLabels[i];
+    });
+    var blocks = [
+      ['#events', 'Salons & Événements', 'De la scénographie de stand à la mise en table et l’accueil sur place, nous faisons vivre le savoir-faire européen en personne afin que acheteurs, presse et invités puissent toucher chaque pièce.', [['Salons', 'CIIE · Art de Vivre à la Française · Design China · Interior Lifestyle · Hotelex · Foire de Canton'], ['Villes', 'Shanghai · Pékin · Guangzhou']]],
+      ['#social', 'Réseaux Sociaux', 'Portés par Xiaohongshu (RED) ainsi que Weibo et Douyin, nos contenus quotidiens, photographies de table et diffusions en direct sont gérés en interne — pour faire découvrir et aimer les beaux objets au fil du quotidien.', [['Plateformes', 'Xiaohongshu (RED) · Weibo · Douyin'], ['Contenus', 'Photographie nature morte · Art de la table · Collaborations créateurs · Live'], ['Magazines', 'COSMOPOLITAN Chine & presse art de vivre']]],
+      ['#ecommerce', 'E-Commerce', 'Création et gestion complète des boutiques officielles — de l’ouverture et du merchandising visuel aux coffrets cadeaux et à la logistique soignée — en préservant l’esthétique et la pérennité de chaque maison.', [['Boutiques', 'Cutipol · Costa Nova · Le Parfait · KAPKA (4 boutiques officielles)'], ['Exploitation', 'Merchandising · Offres cadeaux · Suivi de marque · Logistique']]],
+      ['#b2b', 'Distribution B2B', 'Partenariats durables avec les grands magasins, concept-stores, cadeaux d’affaires et hôtels de luxe — incluant notre sélection dédiée d’arts de la table européens pour Pang Dong Lai.', [['Partenaires', 'Pang Dong Lai · JD101 · The Beast · Chow Sang Sang · Mercedes-Benz · InterContinental · Waldorf Astoria'], ['Accompagnement', 'Sélection produits · Implantation boutique · Formation équipes · Réassort']]],
+      ['#shooting', 'Studio Visuel', 'Notre studio photo et design intégré à Chengdu est dédié à la nature morte d’arts de la table : compositions sobres et lumière naturelle pour révéler émaux, métal brossé et verre avec justesse.', [['Équipe', 'Photo nature morte · Stylisme de table · Design e-commerce · Retouche'], ['Usages', 'Boutiques officielles · Réseaux sociaux · Campagnes · Catalogues']]]
+    ];
+    blocks.forEach(function (b) {
+      var sec = document.querySelector(b[0]);
+      if (!sec) return;
+      var t = sec.querySelector('.svc-block__title');
+      var n = sec.querySelector('.svc-block__note');
+      var f = sec.querySelector('.svc-block__facts');
+      if (t) t.textContent = b[1];
+      if (n) n.textContent = b[2];
+      if (f && b[3]) {
+        f.innerHTML = b[3].map(function (row) {
+          return '<div><dt>' + row[0] + '</dt><dd>' + row[1] + '</dd></div>';
+        }).join('');
+      }
+    });
+    set('.page-cross__inner', '<div><p class="eyebrow">Collaborer avec TAIYA</p><h2>Accompagner les maisons dans la durée</h2><p>Pour tout projet de partenariat, sélection retail, événementiel ou échange professionnel, n’hésitez pas à nous contacter.</p></div><a class="button button--dark" href="index.html#contact"><span>Nous contacter</span><svg class="icon"><use href="#icon-arrow"></use></svg></a>');
+  }
+
   var pages = {'brands.html':brands,'services.html':servicesOverview,'service-events.html':events,'service-social.html':social,'service-ecommerce.html':ecommerce,'service-b2b.html':b2b,'service-shooting.html':shooting,'about.html':about,'index.html':home};
+  var pagesFr = {'services.html':servicesOverviewFr};
   function run(){
-    var handler = pages[page] || (document.getElementById('hero-title') ? home : null);
+    var handler = _l === 'fr' ? pagesFr[page] : (pages[page] || (document.getElementById('hero-title') ? home : null));
     if (handler) handler();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
