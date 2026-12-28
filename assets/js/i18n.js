@@ -451,7 +451,7 @@
   "THE TEAM": "L'ÉQUIPE",
   "People behind": "Les personnes derrière",
   "Founder": "Fondatrice",
-  "Twelve people, based in Shanghai and Chengdu, working across Europe and China — one team, from first introduction to the shelf.": "Douze personnes, basées à Shanghai et à Chengdu, travaillant entre l’Europe et la Chine — une seule équipe, de la première rencontre au rayon.",
+  "Twelve people, based in Shanghai and Chengdu, working across Europe and China — one team, from first introduction to the shelf.": "Douze personnes, basées en Chine, travaillant entre l’Europe et la Chine — une seule équipe, de la première rencontre au rayon.",
   "the portfolio": "le portfolio",
   "Our team brings together Chinese and international specialists across brand, retail, e-commerce and hospitality — one point of contact from the first meeting to the final table.": "Notre équipe réunit des spécialistes chinois et internationaux de la marque, de la vente au détail, de l'e-commerce et de l'hôtellerie — un interlocuteur unique, de la première rencontre à la table finale.",
   "To be confirmed": "À confirmer",
