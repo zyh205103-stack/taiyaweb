@@ -6,7 +6,7 @@
     "img": "team-daimin.webp",
     "role": "Founder",
     "joined": "",
-    "bio_zh": "拥有二十余年国际贸易与电商经验，读研期间进入日企 株式会社ゲットイット，成为国内较早的进口家居代理人。2012 年创立泰亚家居，擅长品牌战略与营销。中英法三语，中法家庭、两个孩子的妈妈；2026 年设立高校奖学金，支持青年学子。力求通过追求个人价值、行业价值和社会贡献，塑造有灵魂和责任感的企业。",
+    "bio_zh": "拥有二十余年国际贸易与电商经验，读研期间进入株式会社ゲットイット，成为国内较早的进口家居代理人。2012 年创立泰亚家居，擅长品牌战略与营销。中英法三语，中法家庭、两个孩子的妈妈；2026 年设立高校奖学金，支持青年学子。力求通过追求个人价值、行业价值和社会贡献，塑造有灵魂和责任感的企业。",
     "bio_en": "With more than 20 years of experience in international trade and e-commerce, I joined the Japanese company 株式会社ゲットイット while studying for my master's degree and became one of China's early import agents for homeware. I founded TAIYA home in 2012 and specialize in brand strategy and marketing. I speak Chinese, English and French, am a mother of two in a Chinese-French family, and in 2026 established a university scholarship to support young students. I strive to build a company with soul and a sense of responsibility by pursuing personal value, industry value, and social contribution.",
     "teaser_zh": "二十余年国际贸易与电商经验，2012 年创立泰亚家居。",
     "teaser_en": "Over 20 years in international trade and e-commerce; founder of TAIYA home in 2012.",
