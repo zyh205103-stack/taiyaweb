@@ -199,6 +199,7 @@
   "Retailer / distributor": "零售商 / 经销商",
   "Brand owner / China representation": "品牌方 / 寻求中国区授权",
   "BRAND FLAGSHIP STORE": "品牌旗舰店",
+  "For brand partnerships, retail curation, hospitality, press or industry exchange, feel free to call or write to us. Direct communication available in English, French and Chinese.": "如需品牌合作、零售选品、酒店餐饮、新闻媒体，或同行交流，欢迎随时致电或留言。",
   "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "如需品牌合作、零售选品、酒店餐饮、新闻媒体，或同行交流，欢迎随时致电或留言。",
   "Brand owner / maker": "品牌方 / 制造商",
   "MESSAGE": "留言",
@@ -582,6 +583,7 @@
   "Partnering with premier department stores, home concept boutiques and fine dining venues to build a multidimensional offline retail presence.": "Partenariats avec grands magasins, boutiques maison et tables d'exception pour bâtir une présence physique structurée.",
   "An in-house photography and visual content team maintaining unified image quality across online and offline brand touchpoints.": "Équipe interne de photographie et création visuelle assurant une qualité d'image cohérente sur tous les canaux en ligne et hors ligne.",
   "Brand owner / China representation": "Marque / Représentation en Chine",
+  "For brand partnerships, retail curation, hospitality, press or industry exchange, feel free to call or write to us. Direct communication available in English, French and Chinese.": "Pour tout projet de partenariat, sélection retail, hôtellerie, presse ou échange professionnel, n'hésitez pas à nous appeler ou nous écrire. Échanges en français, anglais et chinois.",
   "For exclusive brand representation, premier retail or hospitality enquiries, reach us directly. Direct leadership communication available in English, French and Chinese.": "Pour toute demande de représentation exclusive, retail ou hôtellerie, contactez-nous directement. Échanges directs avec la direction en français, anglais et chinois.",
   "Brand Capabilities": "Nos Expertises",
   "TAIYA home partners with European and international tableware maisons to establish their presence in China — from first debut through curated spaces and dining rooms to the everyday table.": "TAIYA home accompagne les maisons européennes et internationales d'art de la table pour établir leur présence en Chine — de la première présentation aux espaces choisis, jusqu'à la table du quotidien.",
@@ -1119,6 +1121,11 @@
   var lang = (saved === 'zh' || saved === 'fr' || saved === 'en') ? saved : (browserLang.indexOf('zh') === 0 ? 'zh' : (browserLang.indexOf('fr') === 0 ? 'fr' : 'en'));
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
   Object.assign(ZH, {
+    "Bringing European Tableware": "把欧洲的餐桌艺术，认真带给中国客户",
+    "To Everyday Chinese Homes": "让更多的人回归慢生活，乐享一日三餐",
+    "For 15 years, we have focused on one thing: bringing fine European tableware into everyday Chinese homes.": "成立 15 年来，我们只认真做一件事：把欧洲的好餐具，带进中国家庭的日常。",
+    "Curated European Craft": "精选欧洲好物",
+    "For the Warm Everyday Table": "陪伴温暖餐桌",
     "Curated European Tableware": "把欧洲的餐桌艺术，认真带给中国客户",
     "For the Contemporary Table": "让更多的人回归慢生活，乐享一日三餐",
     "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "从世界货架到中国餐桌，TAIYA HOME 让好器物走进日常。",
@@ -1139,6 +1146,11 @@
     "Corporate gifting / events": "企业礼赠 / 活动合作"
   });
   Object.assign(FR, {
+    "Bringing European Tableware": "Arts de la table européens",
+    "To Everyday Chinese Homes": "Pour le quotidien en Chine",
+    "For 15 years, we have focused on one thing: bringing fine European tableware into everyday Chinese homes.": "Depuis 15 ans, nous nous consacrons à une seule mission : faire entrer l'art de la table européen dans le quotidien des foyers chinois.",
+    "Curated European Craft": "Maisons européennes choisies",
+    "For the Warm Everyday Table": "Pour une table chaleureuse",
     "Curated European Tableware": "Arts de la table européens",
     "For the Contemporary Table": "Pour la table contemporaine",
     "TAIYA home represents European and international tableware maisons in China — focused on exclusive stewardship and long-term brand building.": "TAIYA home représente les maisons européennes d’arts de la table en Chine, avec un accompagnement exclusif et durable.",
