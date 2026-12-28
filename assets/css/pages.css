@@ -2710,6 +2710,13 @@ body.is-member-modal {
   margin-top: 12px;
 }
 
+.svc-strip--3-press {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 720px;
+  margin-top: 10px;
+}
+
 .svc-strip figure {
   margin: 0;
   aspect-ratio: 1 / 1;
@@ -2730,6 +2737,10 @@ body.is-member-modal {
 }
 
 .svc-strip--2-events figure {
+  aspect-ratio: 3 / 2;
+}
+
+.svc-strip--3-press figure {
   aspect-ratio: 3 / 2;
 }
 
