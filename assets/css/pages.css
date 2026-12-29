@@ -2925,8 +2925,25 @@ body.is-member-modal {
   }
 
   .svc-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .svc-strip--3-events,
+  .svc-strip--3-press {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .svc-strip--2-events,
+  .svc-strip--2-portrait {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    gap: 6px;
+  }
+
+  .svc-strip--2-events,
+  .svc-strip--3-press {
+    margin-top: 6px;
   }
 
   .svc-flagships {
