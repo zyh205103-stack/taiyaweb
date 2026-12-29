@@ -1118,8 +1118,8 @@
   var page = seg.indexOf('.') === -1 ? seg + '.html' : seg;
   var saved = localStorage.getItem('taiya-lang');
   var browserLang = (navigator.language || '').toLowerCase();
-  var lang = (saved === 'zh' || saved === 'fr' || saved === 'en') ? saved : (browserLang.indexOf('zh') === 0 ? 'zh' : (browserLang.indexOf('fr') === 0 ? 'fr' : 'en'));
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'fr' ? 'fr' : 'en');
+  var lang = (saved === 'zh' || saved === 'en') ? saved : (browserLang.indexOf('zh') === 0 ? 'zh' : 'en');
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   Object.assign(ZH, {
     "Bringing European Tableware": "把欧洲的餐桌艺术，认真带给中国客户",
     "To Everyday Chinese Homes": "让更多的人回归慢生活，乐享一日三餐",
@@ -1229,7 +1229,7 @@
     if (!header) return;
     var sw = document.createElement('div');
     sw.className = 'lang-switch';
-    sw.innerHTML = '<button type="button" data-lang="en" class="' + (lang === 'en' ? 'is-active' : '') + '">EN</button><span>/</span><button type="button" data-lang="zh" class="' + (lang === 'zh' ? 'is-active' : '') + '">中文</button><span>/</span><button type="button" data-lang="fr" class="' + (lang === 'fr' ? 'is-active' : '') + '">FR</button>';
+    sw.innerHTML = '<button type="button" data-lang="en" class="' + (lang === 'en' ? 'is-active' : '') + '">EN</button><span>/</span><button type="button" data-lang="zh" class="' + (lang === 'zh' ? 'is-active' : '') + '">中文</button>';
     sw.addEventListener('click', function (e) {
       var b = e.target.closest('[data-lang]');
       if (!b) return;
