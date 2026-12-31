@@ -2717,6 +2717,12 @@ body.is-member-modal {
   margin-top: 10px;
 }
 
+.svc-strip--3-studio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 780px;
+}
+
 .svc-strip figure {
   margin: 0;
   aspect-ratio: 1 / 1;
@@ -2742,6 +2748,14 @@ body.is-member-modal {
 
 .svc-strip--3-press figure {
   aspect-ratio: 3 / 2;
+}
+
+.svc-strip--3-studio figure {
+  aspect-ratio: 7 / 10;
+}
+
+.svc-strip--3-studio img {
+  object-position: center 55%;
 }
 
 .svc-strip--3-events img {
@@ -2930,7 +2944,8 @@ body.is-member-modal {
   }
 
   .svc-strip--3-events,
-  .svc-strip--3-press {
+  .svc-strip--3-press,
+  .svc-strip--3-studio {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 6px;
   }
