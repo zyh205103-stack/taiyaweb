@@ -2723,6 +2723,13 @@ body.is-member-modal {
   max-width: 780px;
 }
 
+.svc-strip--studio-pair {
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr);
+  gap: 12px;
+  max-width: 780px;
+  align-items: stretch;
+}
+
 .svc-strip figure {
   margin: 0;
   aspect-ratio: 1 / 1;
@@ -2756,6 +2763,19 @@ body.is-member-modal {
 
 .svc-strip--3-studio img {
   object-position: center 55%;
+}
+
+.svc-strip--studio-pair figure {
+  aspect-ratio: auto;
+  height: 100%;
+}
+
+.svc-strip--studio-pair figure:first-child {
+  aspect-ratio: 7 / 10;
+}
+
+.svc-strip--studio-pair figure:last-child {
+  aspect-ratio: 3 / 2;
 }
 
 .svc-strip--3-events img {
@@ -2953,6 +2973,11 @@ body.is-member-modal {
   .svc-strip--2-events,
   .svc-strip--2-portrait {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .svc-strip--studio-pair {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr);
     gap: 6px;
   }
 
